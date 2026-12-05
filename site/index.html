@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en-GH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Nestling 2Innovate Initiative | Free tech training for young Ghanaians</title>
+<meta name="description" content="Nestling 2Innovate (N2I) is a free pathway for young Ghanaians, from a first keyboard to a first paid opportunity, through web development, AI/ML and entrepreneurship. A programme of BEEVIF, Accra.">
+<meta property="og:title" content="Nestling 2Innovate Initiative · Nest, Wings, Flight">
+<meta property="og:description" content="Ghana has the talent. We build the way in. Free web development, AI/ML and entrepreneurship training for young Ghanaians.">
+<meta property="og:image" content="assets/photo-gemini-certs-web.jpg">
+<meta name="theme-color" content="#12202B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#F6F4EF;color:#12202B;font-family:'IBM Plex Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0E6F9A;text-decoration:none}
+a:hover{color:#0A506F}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid #F4A626!important;outline-offset:3px!important;box-shadow:0 0 0 7px #12202B!important;border-radius:6px}
+main:focus-visible{outline:none!important;box-shadow:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@keyframes n2iFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes n2iDrift{0%,100%{transform:translate(0,0)}50%{transform:translate(8px,-18px)}}
+@keyframes n2iMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+<script src="n2i-backend.js"></script>
+</helmet>
+
+<div style="min-height:100vh;overflow-x:clip;zoom:{{ zoom }};filter:{{ contrastFilter }}">
+<!-- Skip link: first stop for keyboard and screen-reader users -->
+<a href="#main" style="position:absolute;left:12px;top:-120px;z-index:100;padding:16px 22px;border-radius:999px;background:#12202B;color:#fff;font:600 17px/1 Outfit,sans-serif" style-focus="top:12px;color:#fff">Skip to main content</a>
+<!-- Accessibility bar: text size, high contrast, animations. Choices are saved in the browser -->
+<div id="a11y" role="region" aria-label="Accessibility options" style="background:#fff;border-bottom:1px solid rgba(18,32,43,.1)">
+<div style="max-width:1280px;margin:0 auto;padding:6px clamp(20px,4vw,48px);display:flex;align-items:center;justify-content:flex-end;gap:8px 18px;flex-wrap:wrap;font:500 15px/1 Outfit,sans-serif;color:#12202B">
+<sc-if value="{{ a11yWide }}" hint-placeholder-val="{{ true }}"><span style="margin-right:auto;font:600 15px/1 Outfit,sans-serif">Make this site easier to use</span></sc-if>
+<sc-if value="{{ a11yCompact }}" hint-placeholder-val="{{ false }}"><button onClick="{{ toggleA11y }}" aria-expanded="{{ a11yOpen }}" style="margin-right:auto;min-height:44px;padding:0 4px;border:none;background:transparent;color:#12202B;font:600 15px/1 Outfit,sans-serif;cursor:pointer;text-decoration:underline">Text size and contrast {{ a11yIcon }}</button></sc-if>
+<sc-if value="{{ showA11y }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;padding-bottom:4px">
+<div role="group" aria-label="Text size" style="display:flex;align-items:center;gap:6px"><span>Text size</span>
+<sc-for list="{{ sizes }}" as="z" hint-placeholder-count="3">
+<button onClick="{{ z.set }}" aria-pressed="{{ z.on }}" aria-label="{{ z.aria }}" style="min-width:44px;height:44px;border-radius:999px;border:1.5px solid #12202B;background:{{ z.bg }};color:{{ z.fg }};font:700 {{ z.fs }}/1 Outfit,sans-serif;cursor:pointer;padding:0">A</button>
+</sc-for>
+</div>
+<button onClick="{{ toggleHc }}" aria-pressed="{{ hcOn }}" style="height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #12202B;background:{{ hcBg }};color:{{ hcFg }};font:600 15px/1 Outfit,sans-serif;cursor:pointer">High contrast: {{ hcState }}</button>
+<button onClick="{{ toggleMotion }}" aria-pressed="{{ motionOff }}" style="height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #12202B;background:{{ moBg }};color:{{ moFg }};font:600 15px/1 Outfit,sans-serif;cursor:pointer">Animations: {{ motionState }}</button>
+
+</div>
+</sc-if>
+</div>
+</div>
+
+<sc-if value="{{ showAnnouncement }}" hint-placeholder-val="{{ true }}">
+<a href="#partnership" style="display:flex;align-items:center;justify-content:center;gap:6px 14px;flex-wrap:wrap;padding:8px 24px;background:#0C2A4D;color:#fff;font:500 15px/1.4 'IBM Plex Sans',sans-serif;text-align:center" style-hover="background:#0F3460">
+<span style="font:700 13px/1 Outfit,sans-serif;letter-spacing:.18em;color:#0C2A4D;background:#F4A626;padding:6px 9px;border-radius:999px">NEW</span>
+<span style="text-wrap:pretty">N2I is now an official outreach partner of the Najafi 100 Million Learners Global Initiative.</span>
+<sc-if value="{{ a11yWide }}" hint-placeholder-val="{{ true }}"><span style="color:#F4A626;font-weight:600">Read more →</span></sc-if>
+</a>
+</sc-if>
+
+<!-- Sticky header: logo, main navigation, scroll progress bar -->
+<header style="box-shadow:{{ headerShadow }};transition:box-shadow .3s;position:sticky;top:0;z-index:50;background:rgba(246,244,239,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(18,32,43,.08)">
+<div style="position:absolute;left:0;bottom:-1px;height:2px;background:linear-gradient(90deg,#21A97C,#2E9BC6,#F4A626);width:{{ progress }};transition:width .1s linear"></div>
+<div style="max-width:1280px;margin:0 auto;padding:14px clamp(20px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px">
+<a href="#top" style="display:flex;align-items:center"><img src="assets/n2i-lockup-h-crop.png" alt="Nestling 2Innovate Initiative" style="height:58px;width:auto;display:block"></a>
+<sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+<nav aria-label="Main" style="display:flex;align-items:center;gap:26px;font:500 16px/1 Outfit,sans-serif;white-space:nowrap">
+<a href="#story" style="color:#12202B;padding:14px 0" style-hover="color:#0E6F9A">Our story</a>
+<a href="#pathway" style="color:#12202B;padding:14px 0" style-hover="color:#0E6F9A">Courses</a>
+<a href="#partnership" style="color:#12202B;padding:14px 0" style-hover="color:#0E6F9A">100M Learners</a>
+<a href="#impact" style="color:#12202B;padding:14px 0" style-hover="color:#0E6F9A">Impact</a>
+<a href="#news" style="color:#12202B;padding:14px 0" style-hover="color:#0E6F9A">News</a>
+<a href="#team" style="color:#12202B;padding:14px 0" style-hover="color:#0E6F9A">Team</a>
+<div style="display:flex;gap:10px;margin-left:8px">
+<a href="#partner" style="padding:12px 18px;border-radius:999px;border:1.5px solid #12202B;color:#12202B;font-weight:600" style-hover="background:#12202B;color:#fff">Donate</a>
+<a href="#involved" style="padding:12px 20px;border-radius:999px;background:#0E6F9A;color:#fff;font-weight:600;border:1.5px solid #0E6F9A" style-hover="background:#0A506F;border-color:#0A506F;color:#fff">Apply free</a>
+</div>
+</nav>
+</sc-if>
+<sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
+<button onClick="{{ toggleMenu }}" aria-expanded="{{ menuOpen }}" style="min-width:76px;height:48px;padding:0 16px;border-radius:999px;border:1.5px solid #12202B;background:transparent;font:600 14px Outfit,sans-serif;color:#12202B;cursor:pointer">{{ menuLabel }}</button>
+</sc-if>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<nav aria-label="Main" style="max-height:calc(100vh - 96px);overflow-y:auto;display:flex;flex-direction:column;gap:4px;padding:8px 20px 24px;font:600 22px/1 Outfit,sans-serif;border-top:1px solid rgba(18,32,43,.08)">
+<a href="#story" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">Our story</a>
+<a href="#about" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">About and mission</a>
+<a href="#pathway" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">Courses</a>
+<a href="#partnership" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">100M Learners</a>
+<a href="#impact" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">Impact</a>
+<a href="#news" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">News</a>
+<a href="#team" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">Team</a>
+<a href="#involved" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">Apply or volunteer</a>
+<a href="#partner" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">Donate or partner</a>
+<a href="#faq" onClick="{{ closeMenu }}" style="color:#12202B;padding:14px 0">Questions</a>
+<a href="get-involved.html#partner" style="margin-top:10px;padding:16px 20px;border-radius:999px;background:#0E6F9A;color:#fff;text-align:center;font-size:18px">Partner with us</a>
+</nav>
+</sc-if>
+</header>
+<main id="main" tabIndex="-1">
+
+<!-- ===== 01 Hero ===== -->
+<section id="top" data-screen-label="01 Hero" style="max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,4vw,48px) clamp(40px,5vw,72px)">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:clamp(40px,5vw,72px);align-items:center">
+<div style="display:flex;flex-direction:column;gap:28px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">GHANA · NEST · WINGS · FLIGHT</div>
+<h1 style="font:700 clamp(48px,6.6vw,96px)/.98 Outfit,sans-serif;letter-spacing:-.035em;text-wrap:balance">Ghana has the talent. We build the <span style="color:#0E6F9A">way in.</span></h1>
+<p style="font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:#3C4B57;max-width:34em;text-wrap:pretty">Nestling 2Innovate is a free pathway for young Ghanaians, from a first keyboard to a first paid opportunity. Learners build real things in web development, AI/ML and entrepreneurship, and leave with proof they can show.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="#partner" style="display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:18px 26px;border-radius:999px;background:#12202B;color:#fff;font:600 17px/1 Outfit,sans-serif" style-hover="background:#0A506F;color:#fff">Fund a learner <span style="color:#F4A626">→</span></a>
+<a href="#involved" style="display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:18px 26px;border-radius:999px;border:1.5px solid rgba(18,32,43,.45);color:#12202B;font:600 17px/1 Outfit,sans-serif" style-hover="border-color:#12202B;color:#12202B">Apply to learn free</a>
+</div>
+<div style="display:flex;align-items:center;gap:14px;padding-top:8px;font-size:16px;color:#4A5A66;flex-wrap:wrap">
+<span style="display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;min-width:0"><span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.2em;white-space:nowrap">A PROGRAMME OF</span><img src="assets/beevif-logo-crop.png" alt="BEEVIF International" style="height:34px;width:auto"></span>
+<sc-if value="{{ a11yWide }}" hint-placeholder-val="{{ true }}"><span style="width:1px;height:28px;background:rgba(18,32,43,.18)"></span></sc-if>
+<span style="display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;min-width:0"><span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.2em;white-space:nowrap">OUTREACH PARTNER</span><img src="assets/100m-h.png" alt="100 Million Learners" style="height:22px;width:auto;max-width:100%"></span>
+</div>
+</div>
+
+<div style="position:relative;width:100%;max-width:540px;justify-self:center;aspect-ratio:5/6">
+{{ heroDots }}
+<div style="position:absolute;top:14%;left:15%;right:15%;bottom:12%;border-radius:999px 999px 28px 28px;overflow:hidden;background:#E6E1D6"><img src="./justin-essah-ggaekgbhjpm-unsplash-mwaahc6f-fhkj.jpg" alt="A young woman smiling proudly" style="width:100%;height:100%;object-fit:cover;object-position:50% 28%;display:block"></div>
+<div style="position:absolute;left:4%;right:4%;bottom:0;height:46%;overflow:hidden;pointer-events:none">
+<div style="position:absolute;left:0;right:0;bottom:0;aspect-ratio:1;border-radius:50%;border:clamp(28px,4.2vw,52px) solid #0A506F"></div>
+</div>
+<div style="position:absolute;left:33%;right:33%;bottom:15%;aspect-ratio:3/1.05;background:#21A97C;clip-path:polygon(0 45%,50% 0,100% 45%,100% 100%,50% 58%,0 100%)"></div>
+<div style="position:absolute;right:-2%;bottom:24%;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 18px 40px -18px rgba(18,32,43,.35);display:flex;flex-direction:column;gap:4px;min-width:170px">
+<div style="font:700 30px/1 Outfit,sans-serif;letter-spacing:-.02em">50+ → 20</div>
+<div style="font-size:15px;line-height:1.35;color:#4A5A66">applicants for 20 places in our first 100M Learners bootcamp</div>
+</div>
+</div>
+</div>
+
+<div ref="{{ statsRef }}" style="margin-top:clamp(48px,6vw,88px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));border-top:1.5px solid #12202B">
+<sc-for list="{{ stats }}" as="s" hint-placeholder-count="4">
+<div style="padding:24px 24px 4px 0;display:flex;flex-direction:column;gap:8px">
+<div style="font:700 clamp(44px,5vw,64px)/1 Outfit,sans-serif;letter-spacing:-.04em">{{ s.display }}</div>
+<div style="font-size:17px;color:#4A5A66">{{ s.label }}</div>
+</div>
+</sc-for>
+</div>
+<p style="margin-top:14px;font-size:16px;color:#4A5A66">Source: N2I impact report, June 2025 to August 2026. <a href="#impact" style="text-decoration:underline">See every programme, including the one that went wrong.</a></p>
+</section>
+
+<!-- ===== 02 Our story ===== -->
+<section id="story" data-screen-label="02 Our story" style="background:#12202B;color:#fff;position:relative;overflow:hidden;scroll-margin-top:80px">
+<div aria-hidden="true" style="position:absolute;right:-180px;top:-220px;width:620px;height:620px;border-radius:50%;border:70px solid rgba(46,155,198,.12)"></div>
+<div style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px);position:relative;display:flex;flex-direction:column;gap:clamp(56px,7vw,96px)">
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,88px);align-items:center">
+<div style="display:flex;flex-direction:column;gap:24px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#F4A626">OUR STORY</div>
+<h2 style="font:700 clamp(38px,4.8vw,68px)/1.02 Outfit,sans-serif;letter-spacing:-.035em;text-wrap:balance">In 2018, a teacher in Ghana drew a computer in chalk.</h2>
+<p style="font-size:19px;line-height:1.65;color:#DCE6EC;text-wrap:pretty">Richard Appiah Akoto teaches in the Ashanti Region. His school had not had a working computer in years, so he drew Microsoft Word on the blackboard by hand, every menu and every button, so his students could pass an exam about a machine they had never touched.</p>
+<p style="font-size:19px;line-height:1.65;color:#DCE6EC;text-wrap:pretty">The photos went around the world. We keep thinking about the other side of that blackboard: the teenagers copying it down. N2I began with one question. What happens to a curious child when nobody hands them anything to build with?</p>
+</div>
+<figure style="margin:0;display:flex;flex-direction:column;gap:14px">
+<div aria-hidden="true" style="background:#1B2E3A;border:10px solid #5A4632;border-radius:14px;padding:clamp(16px,3vw,30px);aspect-ratio:4/3;display:flex">
+<div style="flex:1;border:2px dashed rgba(255,255,255,.75);border-radius:10px;display:flex;flex-direction:column;min-width:0">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:2px dashed rgba(255,255,255,.6);font:500 16px/1 Outfit,sans-serif;color:#fff"><span>Document1</span><span style="display:flex;gap:6px"><span style="width:12px;height:12px;border:2px solid #fff"></span><span style="width:12px;height:12px;border:2px solid #fff"></span><span style="width:12px;height:12px;border:2px solid #F4A626"></span></span></div>
+<div style="display:flex;gap:18px;flex-wrap:wrap;padding:10px 14px;border-bottom:2px dashed rgba(255,255,255,.6);font:500 16px/1 Outfit,sans-serif;color:#F4A626"><span>File</span><span>Home</span><span>Insert</span><span>Layout</span><span>Review</span></div>
+<div style="display:flex;gap:8px;padding:10px 14px;border-bottom:2px dashed rgba(255,255,255,.6);font:700 16px/1 Outfit,sans-serif;color:#fff"><span style="width:28px;height:28px;border:2px solid #fff;display:flex;align-items:center;justify-content:center">B</span><span style="width:28px;height:28px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-style:italic">I</span><span style="width:28px;height:28px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;text-decoration:underline">U</span><span style="flex:1;max-width:120px;height:28px;border:2px solid #6FD3AE"></span></div>
+<div style="flex:1;margin:14px;border:2px dashed rgba(255,255,255,.75);padding:16px;display:flex;flex-direction:column;gap:12px;justify-content:center"><span style="height:0;border-top:2px dashed #fff;width:80%"></span><span style="height:0;border-top:2px dashed #fff;width:62%"></span><span style="height:0;border-top:2px dashed #8FD0EA;width:70%"></span></div>
+</div>
+</div>
+<figcaption style="font-size:17px;line-height:1.5;color:#B9C6CF">A word processor drawn by hand on a classroom blackboard. Ashanti Region, 2018. Illustration.</figcaption>
+</figure>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,96px);align-items:end">
+<div style="display:flex;flex-direction:column;gap:18px">
+<div style="font:700 clamp(96px,15vw,200px)/.85 Outfit,sans-serif;letter-spacing:-.05em">1 in 3</div>
+<p style="font:500 clamp(22px,2.4vw,30px)/1.3 Outfit,sans-serif;color:#DCE6EC;max-width:19em;text-wrap:balance">Ghanaians aged 15 to 24 who wanted work in 2025 could not find it. In Greater Accra it was nearly 1 in 2.</p>
+<p style="font-size:16px;line-height:1.5;color:#B9C6CF">Ghana Statistical Service, Quarterly Labour Force Survey, 2025.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:26px">
+<p style="font:600 clamp(26px,2.8vw,38px)/1.2 Outfit,sans-serif;letter-spacing:-.015em;text-wrap:balance">"Ghana does not have a talent problem. Ghana has a pipeline problem."</p>
+<div style="display:flex;align-items:center;gap:14px">
+<img src="assets/team/samuel-etsiakoh.jpg" alt="" style="width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 22%">
+<div style="display:flex;flex-direction:column;gap:3px"><div style="font:600 17px/1.2 Outfit,sans-serif">Samuel Etsiakoh, Founder</div><div style="font-size:16px;color:#B9C6CF">"The children who build", TEDxTaifa, 17 October 2026</div></div>
+</div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:24px">
+<p style="font:500 clamp(22px,2.2vw,28px)/1.35 Outfit,sans-serif;max-width:30em;text-wrap:pretty">The pipe from classroom to career leaks in four places. You do not fix that by blaming the water. You fix the joints.</p>
+<div style="display:flex;flex-direction:column;border-top:1.5px solid rgba(255,255,255,.5)">
+<sc-for list="{{ leaks }}" as="lk" hint-placeholder-count="4">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px 32px;align-items:baseline;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.18)">
+<div style="font:700 clamp(24px,2.4vw,32px)/1.1 Outfit,sans-serif;letter-spacing:-.02em;display:flex;align-items:baseline;gap:14px"><span style="font:600 14px/1 'IBM Plex Mono',monospace;color:#B9C6CF">{{ lk.n }}</span>{{ lk.name }}</div>
+<div style="font-size:18px;line-height:1.5;color:#DCE6EC">{{ lk.leak }}</div>
+<div style="font-size:18px;line-height:1.5;color:#fff;display:flex;gap:12px;align-items:baseline"><span style="flex:none;width:10px;height:10px;border-radius:50%;background:{{ lk.color }}"></span><span><strong>{{ lk.stage }}</strong> {{ lk.fix }}</span></div>
+</div>
+</sc-for>
+</div>
+<p style="font:600 clamp(24px,2.6vw,34px)/1.25 Outfit,sans-serif;letter-spacing:-.015em;color:#F4A626;max-width:26em;text-wrap:balance">The curiosity does not die. It waits. Our job is to stop wasting it.</p>
+</div>
+</div>
+</section>
+
+<!-- ===== 03 About ===== -->
+<section id="about" data-screen-label="03 About" style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px);scroll-margin-top:80px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,6vw,88px);align-items:center">
+<div style="position:relative">
+<div style="border-radius:28px;overflow:hidden;aspect-ratio:4/3.4;background:#E6E1D6"><img src="assets/photo-gemini-certs-web.jpg" alt="N2I learners at Special Grace Academy holding their Google Gemini Certified Student certificates" style="width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block"></div>
+<div style="position:absolute;left:clamp(12px,2vw,24px);bottom:clamp(12px,2vw,24px);background:#fff;border-radius:16px;padding:14px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 18px 40px -18px rgba(18,32,43,.4)">
+<span style="width:12px;height:12px;border-radius:50%;background:#21A97C"></span>
+<span style="font:600 15px/1.3 Outfit,sans-serif">Google Gemini Certificate (K12) · Cohort 2<br><span style="font-weight:400;color:#4A5A66">9 of 9 learners certified</span></span>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:24px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">ABOUT N2I</div>
+<h2 style="font:700 clamp(38px,4.6vw,64px)/1.02 Outfit,sans-serif;letter-spacing:-.035em;text-wrap:balance">A way in, built in Accra.</h2>
+<p style="font-size:19px;line-height:1.65;color:#3C4B57;text-wrap:pretty">Nestling 2Innovate Initiative (N2I) is the flagship programme of the Baiden Etsiakoh Eagle Vision Foundation (BEEVIF), a registered Ghanaian non-profit working to break the cycle of poverty through education, health and relief goods.</p>
+<p style="font-size:19px;line-height:1.65;color:#3C4B57;text-wrap:pretty">We started in June 2025 with two learners and a web design course. By August 2026 we had run four programmes for 23 young people alongside partner schools such as Special Grace Academy, and learners had completed virtual internships and job simulations with global firms. We did it without a single grant.</p>
+<p style="font-size:19px;line-height:1.65;color:#3C4B57;text-wrap:pretty">In September 2026, about 20 students from St John's Grammar Senior High School joined our third Google Gemini cohort. Those who have finished are now on the web development and AI tracks.</p>
+<div style="display:flex;align-items:center;gap:24px;flex-wrap:wrap"><img src="assets/beevif-logo-crop.png" alt="BEEVIF International" style="height:56px;width:auto"><a href="#team" style="font:600 17px/1 Outfit,sans-serif;color:#0E6F9A;border-bottom:1.5px solid currentColor;padding-bottom:4px" style-hover="color:#0A506F">Meet the team →</a></div>
+</div>
+</div>
+
+<div style="margin-top:clamp(56px,7vw,96px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px">
+<div style="background:#12202B;color:#fff;border-radius:28px;padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;align-items:center;gap:12px"><span style="width:14px;height:14px;border-radius:50%;background:#F4A626"></span><span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.26em;color:#F4A626">OUR MISSION</span></div>
+<p style="font:600 clamp(24px,2.5vw,34px)/1.2 Outfit,sans-serif;letter-spacing:-.015em;text-wrap:pretty">To carry young Ghanaians from their first keyboard to their first paid opportunity, through free, hands-on training in web development, AI and entrepreneurship.</p>
+</div>
+<div style="background:#fff;border:1.5px solid rgba(18,32,43,.1);border-radius:28px;padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;align-items:center;gap:12px"><span style="width:14px;height:14px;border-radius:50%;background:#2E9BC6"></span><span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.26em;color:#0E6F9A">OUR VISION</span></div>
+<p style="font:600 clamp(24px,2.5vw,34px)/1.2 Outfit,sans-serif;letter-spacing:-.015em;text-wrap:pretty">A Ghana where every young person, whatever their background, has a way into the digital economy and the confidence to build in it.</p>
+</div>
+</div>
+
+<div style="margin-top:clamp(48px,6vw,80px);display:flex;flex-direction:column;gap:24px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">WHAT WE STAND FOR</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0;border-top:1.5px solid #12202B">
+<sc-for list="{{ values }}" as="v" hint-placeholder-count="4">
+<div style="padding:24px 24px 8px 0;display:flex;flex-direction:column;gap:10px">
+<div style="font:600 14px/1 'IBM Plex Mono',monospace;color:#4A5A66">{{ v.n }}</div>
+<div style="font:700 22px/1.15 Outfit,sans-serif;letter-spacing:-.01em">{{ v.name }}</div>
+<p style="font-size:17px;line-height:1.6;color:#3C4B57;text-wrap:pretty">{{ v.body }}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- ===== 04 Pathway ===== -->
+<section id="pathway" data-screen-label="04 Pathway" style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px);scroll-margin-top:80px">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,64px)">
+<div style="display:flex;flex-direction:column;gap:18px;max-width:720px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">THE PATHWAY</div>
+<h2 style="font:700 clamp(40px,5vw,72px)/1 Outfit,sans-serif;letter-spacing:-.035em;text-wrap:balance">Nest. Wings. Flight.</h2>
+</div>
+<p style="font-size:19px;line-height:1.55;color:#3C4B57;max-width:30em;text-wrap:pretty">One continuous journey, not a one-off workshop. Every learner moves through three stages, and every stage ends with something they can show.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px">
+<sc-for list="{{ stages }}" as="st" hint-placeholder-count="3">
+<button onClick="{{ st.select }}" aria-pressed="{{ st.on }}" style="all:unset;cursor:pointer;display:flex;flex-direction:column;gap:22px;padding:30px 28px 30px;border-radius:24px;background:{{ st.bg }};color:{{ st.fg }};border:1.5px solid {{ st.border }};transition:background .3s,color .3s;min-height:380px">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.24em;opacity:.75">STAGE {{ st.n }}</span>
+<span style="width:46px;height:16px;background:{{ st.color }};clip-path:polygon(0 60%,50% 0,100% 60%,100% 100%,50% 45%,0 100%)"></span>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="font:700 clamp(40px,4vw,56px)/1 Outfit,sans-serif;letter-spacing:-.035em">{{ st.name }}</div>
+<div style="font:500 20px/1.3 Outfit,sans-serif;color:{{ st.accentText }}">{{ st.tag }}</div>
+</div>
+<p style="font-size:17px;line-height:1.6;opacity:.85;text-wrap:pretty">{{ st.body }}</p>
+<div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:8px">
+<sc-for list="{{ st.items }}" as="it" hint-placeholder-count="3">
+<span style="font:500 14px/1 'IBM Plex Sans',sans-serif;padding:9px 12px;border-radius:999px;border:1px solid {{ st.chip }}">{{ it }}</span>
+</sc-for>
+</div>
+</button>
+</sc-for>
+</div>
+<div id="courses" style="margin-top:clamp(56px,7vw,88px);display:flex;flex-direction:column;gap:24px;scroll-margin-top:100px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap">
+<h3 style="font:700 clamp(28px,3vw,40px)/1.05 Outfit,sans-serif;letter-spacing:-.025em">Three courses. No fees.</h3>
+<a href="#involved" style="font:600 17px/1 Outfit,sans-serif;color:#0E6F9A;border-bottom:1.5px solid currentColor;padding-bottom:4px" style-hover="color:#0A506F">Apply for the next cohort →</a>
+</div>
+<p style="font-size:19px;line-height:1.55;color:#3C4B57;max-width:40em;text-wrap:pretty;display:flex;gap:12px;align-items:baseline"><span style="flex:none;width:10px;height:10px;border-radius:50%;background:#21A97C"></span><span><strong style="color:#12202B">Courses run mostly online.</strong> A limited number of learners can join in person on weekends at Special Grace Academy in Accra.</span></p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px">
+<sc-for list="{{ courses }}" as="c" hint-placeholder-count="3">
+<article style="background:#fff;border-radius:24px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;border:1.5px solid rgba(18,32,43,.1)">
+<div style="height:6px;width:56px;border-radius:3px;background:{{ c.color }}"></div>
+<h4 style="margin:0;font:700 28px/1.05 Outfit,sans-serif;letter-spacing:-.025em">{{ c.name }}</h4>
+<p style="font-size:17px;line-height:1.6;color:#3C4B57;text-wrap:pretty">{{ c.body }}</p>
+<dl style="margin:auto 0 0;display:flex;flex-direction:column;gap:12px;padding-top:16px;border-top:1px solid rgba(18,32,43,.12)">
+<div style="display:flex;flex-direction:column;gap:4px"><dt style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.2em;color:#4A5A66">WHO IT IS FOR</dt><dd style="margin:0;font-size:17px;line-height:1.45">{{ c.who }}</dd></div>
+<div style="display:flex;flex-direction:column;gap:4px"><dt style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.2em;color:#4A5A66">YOU LEAVE WITH</dt><dd style="margin:0;font-size:17px;line-height:1.45">{{ c.proof }}</dd></div>
+</dl>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- ===== 05 100M Learners partnership ===== -->
+<section id="partnership" data-screen-label="05 100M Learners partnership" style="background:#0C2A4D;color:#fff;position:relative;overflow:hidden;scroll-margin-top:80px">
+<div style="position:absolute;left:52%;top:120px;width:900px;height:900px;border-radius:50%;border:110px solid rgba(46,155,198,.14)"></div>
+{{ partnerDots }}
+<div style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px);position:relative">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#F4A626;margin-bottom:28px">PARTNERSHIP ANNOUNCEMENT · OCTOBER 2026</div>
+<h2 style="font:700 clamp(44px,6.4vw,96px)/.98 Outfit,sans-serif;letter-spacing:-.035em;max-width:13em;text-wrap:balance">World-class learning at no cost to learners. From nest to flight.</h2>
+<p style="margin-top:32px;font-size:clamp(18px,1.6vw,21px);line-height:1.6;color:#C9D6E3;max-width:44em;text-wrap:pretty"><strong style="color:#fff">Nestling 2Innovate Initiative</strong>, a program of the Baiden Etsiakoh Eagle Vision Foundation, is now an official outreach partner of the <strong style="color:#fff">Najafi 100 Million Learners Global Initiative</strong>, led by Thunderbird School of Global Management at Arizona State University.</p>
+
+<div style="margin-top:48px;display:flex;align-items:center;gap:clamp(24px,4vw,48px);flex-wrap:wrap;padding:28px 0;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)">
+<img src="assets/100m-h-rev.png" alt="100 Million Learners · Francis and Dionne Najafi Global Initiative" style="height:clamp(32px,3.4vw,44px);width:auto">
+<span style="width:1px;height:44px;background:rgba(255,255,255,.25)"></span>
+<img src="assets/tbird-asu-rev.png" alt="Thunderbird School of Global Management · Arizona State University" style="height:clamp(30px,3.2vw,42px);width:auto;max-width:100%">
+</div>
+
+<div style="margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px">
+<sc-for list="{{ programmes }}" as="p" hint-placeholder-count="4">
+<div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:30px 26px;display:flex;flex-direction:column;gap:16px;min-height:280px">
+<div style="height:5px;width:56px;border-radius:3px;background:{{ p.color }}"></div>
+<div style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;color:#9DB3C9">{{ p.level }}</div>
+<div style="font:700 24px/1.15 Outfit,sans-serif;letter-spacing:-.01em;text-wrap:balance">{{ p.name }}</div>
+<p style="font-size:17px;line-height:1.6;color:#C9D6E3;text-wrap:pretty">{{ p.body }}</p>
+</div>
+</sc-for>
+</div>
+
+<div style="margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px">
+<div style="background:#fff;color:#12202B;border-radius:24px;padding:clamp(28px,3.5vw,44px);display:flex;flex-direction:column;gap:20px">
+<div style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.24em;color:#4A5A66">START LEARNING · NO COST TO LEARNERS</div>
+<div style="font:700 clamp(28px,3vw,40px)/1.05 Outfit,sans-serif;letter-spacing:-.025em">Self-paced, online, in up to 40 languages.</div>
+<p style="font-size:17px;line-height:1.6;color:#3C4B57">A digital badge and certificate for every course you complete. Academic credit available on the Intermediate and Advanced pathways.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:auto">
+<a href="https://100millionlearners.org" target="_blank" rel="noopener noreferrer" style="padding:17px 24px;border-radius:999px;background:#0C2A4D;color:#fff;font:600 17px/1 Outfit,sans-serif" style-hover="background:#0E6F9A;color:#fff">Register at 100millionlearners.org →</a>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:24px;align-content:start">
+<div style="display:flex;flex-direction:column;gap:10px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2)">
+<div style="font:700 44px/1 Outfit,sans-serif;letter-spacing:-.03em;color:#F4A626">No. 1</div>
+<div style="font-size:17px;line-height:1.5;color:#C9D6E3">Thunderbird, in the world for international trade, QS International Trade Rankings 2023–2026</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2)">
+<div style="font:700 44px/1 Outfit,sans-serif;letter-spacing:-.03em;color:#F4A626">No. 1</div>
+<div style="font-size:17px;line-height:1.5;color:#C9D6E3">ASU, for innovation in the U.S. for 11 consecutive years, U.S. News &amp; World Report</div>
+</div>
+<p style="grid-column:1/-1;font:500 19px/1.5 Outfit,sans-serif;color:#fff;text-wrap:pretty;padding-top:18px;border-top:1px solid rgba(255,255,255,.2)">"Together, we can bridge educational gaps, foster innovation, and create a brighter future for learners everywhere."<span style="display:block;margin-top:10px;font:400 15px/1.4 'IBM Plex Sans',sans-serif;color:#9DB3C9">Charla Griffy-Brown, Director General and Dean, Thunderbird</span></p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== 06 Impact ===== -->
+<section id="impact" data-screen-label="06 Impact" style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px);scroll-margin-top:80px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px;align-items:end;margin-bottom:clamp(36px,5vw,56px)">
+<div style="display:flex;flex-direction:column;gap:18px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">IMPACT · JUNE 2025 TO AUGUST 2026</div>
+<h2 style="font:700 clamp(48px,6.4vw,96px)/.95 Outfit,sans-serif;letter-spacing:-.04em">23 learners.<br><span style="color:#B46F00">Zero funding.</span></h2>
+</div>
+<p style="font-size:19px;line-height:1.55;color:#3C4B57;max-width:30em;text-wrap:pretty"><strong style="color:#12202B">No grant. No CSR budget. No external funding.</strong> Four programmes across web development, AI/ML and coding, delivered before N2I had a team, with more girls than boys enrolled.</p>
+</div>
+
+<div style="background:#fff;border-radius:28px;padding:clamp(20px,3vw,40px);box-shadow:0 1px 0 rgba(18,32,43,.06),0 30px 60px -40px rgba(18,32,43,.3)">
+<div style="display:flex;gap:20px;justify-content:flex-end;flex-wrap:wrap;font:600 13px/1 Outfit,sans-serif;letter-spacing:.2em;color:#4A5A66;padding-bottom:16px">
+<span style="display:flex;align-items:center;gap:8px"><span style="width:10px;height:10px;border-radius:50%;background:#F4A626"></span>GIRLS</span>
+<span style="display:flex;align-items:center;gap:8px"><span style="width:10px;height:10px;border-radius:50%;background:#2E9BC6"></span>BOYS</span>
+<span style="display:flex;align-items:center;gap:8px"><span style="width:10px;height:10px;border-radius:50%;background:#21A97C"></span>COMPLETED</span>
+</div>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="4">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px 32px;align-items:center;padding:22px 0;border-top:1px solid rgba(18,32,43,.1)">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font:600 19px/1.25 Outfit,sans-serif">{{ r.name }}</div>
+<div style="font-size:16px;color:#4A5A66">{{ r.meta }}</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;height:10px;border-radius:6px;overflow:hidden;gap:3px"><div style="width:{{ r.girlsW }};background:#F4A626;border-radius:6px"></div><div style="flex:1;background:#2E9BC6;border-radius:6px"></div></div>
+<div style="font-size:16px;color:#4A5A66">{{ r.split }}</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;align-items:baseline;gap:10px"><span style="font:700 24px/1 Outfit,sans-serif">{{ r.done }}</span><span style="font-size:16px;color:#4A5A66">{{ r.pct }}</span></div>
+<div style="height:6px;border-radius:4px;background:#ECEFF1;overflow:hidden"><div style="height:100%;width:{{ r.pctW }};background:#21A97C;border-radius:4px"></div></div>
+</div>
+</div>
+</sc-for>
+</div>
+
+<div style="margin-top:16px;background:#12202B;color:#fff;border-radius:28px;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px clamp(32px,5vw,72px);align-items:center">
+<div style="display:flex;flex-direction:column;gap:12px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#F4A626">THE NUMBER THAT TAUGHT US THE MOST</div>
+<div style="font:700 clamp(72px,9vw,128px)/.9 Outfit,sans-serif;letter-spacing:-.05em">1 of 6</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<p style="font-size:19px;line-height:1.6;color:#DCE6EC;text-wrap:pretty">In our 2025 coding programme, six learners started and one finished. Our best reading: where a learner had someone beside them, they finished. Where the support thinned out, they drifted. Same children, same curiosity.</p>
+<p style="font:600 clamp(22px,2.2vw,28px)/1.25 Outfit,sans-serif;text-wrap:balance">"Talent was never the variable. Support was."</p>
+<p style="font-size:19px;line-height:1.6;color:#DCE6EC;text-wrap:pretty">We rebuilt the programme around that. The next cohort finished five out of six.</p>
+</div>
+</div>
+
+<figure style="margin:40px 0 0;position:relative;border-radius:28px;overflow:hidden;width:100%;height:clamp(300px,42vw,540px);background:#E6E1D6">
+<img src="assets/photo-class-of-2025.jpg" alt="N2I Class of 2025 learners in school uniform" style="width:100%;height:100%;object-fit:cover;object-position:78% 40%;display:block">
+<figcaption style="position:absolute;left:0;right:0;bottom:0;padding:clamp(20px,3vw,36px);background:linear-gradient(transparent,rgba(12,22,30,.82));color:#fff;display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap">
+<span style="font:700 clamp(24px,3vw,40px)/1 Outfit,sans-serif;letter-spacing:-.02em">Class of 2025</span>
+<span style="font-size:17px;line-height:1.5;max-width:30em;color:#E3EBF0">Celebrated for the 2025 BECE, global virtual internships and a free web development course.</span>
+</figcaption>
+</figure>
+
+<div style="margin-top:40px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">VIRTUAL INTERNSHIPS &amp; JOB SIMULATIONS COMPLETED IN 2025</div>
+<div style="font-size:16px;color:#4A5A66">Flight stage, in practice</div>
+</div>
+<div style="overflow:hidden;border-top:1px solid rgba(18,32,43,.12);border-bottom:1px solid rgba(18,32,43,.12);padding:22px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)" role="img" aria-label="{{ firmsLabel }}">
+{{ marquee }}
+</div>
+</div>
+<div style="margin-top:clamp(48px,6vw,72px);display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">SINCE THE REPORT · SEPTEMBER 2026 ONWARDS</div>
+<div style="font-size:16px;color:#4A5A66">Results will be published when these cohorts close.</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px">
+<sc-for list="{{ since }}" as="sn" hint-placeholder-count="3">
+<div style="background:#fff;border-radius:24px;padding:28px 26px;display:flex;flex-direction:column;gap:12px;border:1.5px solid rgba(18,32,43,.1)">
+<div style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.2em;color:#0E6F9A">{{ sn.date }}</div>
+<div style="font:700 24px/1.12 Outfit,sans-serif;letter-spacing:-.02em;text-wrap:balance">{{ sn.title }}</div>
+<p style="font-size:17px;line-height:1.6;color:#3C4B57;text-wrap:pretty">{{ sn.body }}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- ===== 07 News ===== -->
+<section id="news" data-screen-label="07 News" style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px);scroll-margin-top:80px">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,56px)">
+<div style="display:flex;flex-direction:column;gap:18px;max-width:720px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">NEWS &amp; SUCCESS STORIES</div>
+<h2 style="font:700 clamp(40px,5vw,72px)/1 Outfit,sans-serif;letter-spacing:-.035em;text-wrap:balance">Learners taking flight.</h2>
+</div>
+<p style="font-size:19px;line-height:1.55;color:#3C4B57;max-width:30em;text-wrap:pretty">Certificates earned, internships completed and milestones from the N2I community.</p>
+</div>
+
+<article style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));background:#0C2A4D;color:#fff;border-radius:28px;overflow:hidden;margin-bottom:16px">
+<div style="min-height:360px;overflow:hidden;background:#123760"><img src="assets/news/one-of-100-million-web.jpg" alt="The N2I and BEEVIF team with guests at the One of 100 Million event, One Airport Square, Accra" style="width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block;transition:transform .9s cubic-bezier(.2,.7,.2,1)" style-hover="transform:scale(1.04)"></div>
+<div style="padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;gap:18px;justify-content:center">
+<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span style="font:700 13px/1 Outfit,sans-serif;letter-spacing:.18em;color:#0C2A4D;background:#F4A626;padding:6px 9px;border-radius:999px">EVENT</span><span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.2em;color:#9DB3C9">ONE AIRPORT SQUARE · ACCRA</span></div>
+<h3 style="font:700 clamp(30px,3.4vw,46px)/1.02 Outfit,sans-serif;letter-spacing:-.03em;margin:0;text-wrap:balance">One of 100 Million: enrol, learn, take flight</h3>
+<p style="font-size:18px;line-height:1.65;color:#C9D6E3;text-wrap:pretty">An orientation session for the Najafi 100 Million Learners Global Initiative. N2I and BEEVIF welcomed young Ghanaians to One Airport Square, walked them through Thunderbird's no-cost online courses and helped each one motivated and inspired, so every learner in the room left as one of the 100 million.</p>
+<a href="#partnership" style="align-self:flex-start;font:600 17px/1 Outfit,sans-serif;color:#F4A626;border-bottom:1.5px solid currentColor;padding-bottom:4px" style-hover="color:#fff">About the partnership →</a>
+</div>
+</article>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px">
+<sc-for list="{{ news }}" as="n" hint-placeholder-count="6">
+<article style="background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;border:1px solid rgba(18,32,43,.08);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s" style-hover="transform:translateY(-6px);box-shadow:0 24px 48px -28px rgba(18,32,43,.45)">
+<div style="aspect-ratio:4/3;overflow:hidden;background:#E6E1D6"><img src="{{ n.img }}" alt="{{ n.alt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:{{ n.pos }};display:block"></div>
+<div style="padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1">
+<div style="display:flex;gap:8px;align-items:center;font:600 13px/1 Outfit,sans-serif;letter-spacing:.18em;color:#4A5A66"><span style="width:8px;height:8px;border-radius:50%;background:{{ n.color }}"></span>{{ n.tag }}</div>
+<h3 style="font:700 22px/1.15 Outfit,sans-serif;letter-spacing:-.015em;margin:0;text-wrap:balance">{{ n.title }}</h3>
+<p style="font-size:17px;line-height:1.6;color:#3C4B57;text-wrap:pretty">{{ n.body }}</p>
+</div>
+</article>
+</sc-for>
+</div>
+</section>
+
+<!-- ===== 08 Team ===== -->
+<section id="team" data-screen-label="08 Team" style="background:#fff;scroll-margin-top:80px">
+<div style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px)">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,56px)">
+<div style="display:flex;flex-direction:column;gap:18px;max-width:720px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">OUR PEOPLE</div>
+<h2 style="font:700 clamp(40px,5vw,72px)/1 Outfit,sans-serif;letter-spacing:-.035em;text-wrap:balance">The people behind the pathway.</h2>
+</div>
+<p style="font-size:19px;line-height:1.55;color:#3C4B57;max-width:30em;text-wrap:pretty">Educators, engineers, designers and advisors who give their time so learners pay nothing. Select a person to read more.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-bottom:16px">
+<div style="background:#F6F4EF;border-radius:28px;padding:clamp(24px,3vw,36px);display:flex;flex-wrap:wrap;gap:28px;align-items:center;grid-column:1/-1">
+<div style="flex:0 1 240px;width:100%;aspect-ratio:4/5;border-radius:999px 999px 20px 20px;overflow:hidden;max-width:300px;background:#C9C9C9"><img src="assets/team/samuel-etsiakoh.jpg" alt="Samuel Etsiakoh" style="width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block"></div>
+<div style="display:flex;flex-direction:column;gap:14px;flex:1 1 320px;min-width:0">
+<div style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.24em;color:#0E6F9A">FOUNDER &amp; DIRECTOR</div>
+<div style="font:700 clamp(32px,3.4vw,48px)/1 Outfit,sans-serif;letter-spacing:-.03em">Samuel Etsiakoh</div>
+<p style="font-size:18px;line-height:1.65;color:#3C4B57;max-width:38em;text-wrap:pretty">Samuel founded and leads Nestling 2Innovate and BEEVIF's partnership with Thunderbird School of Global Management at ASU. He holds degrees in computer science and information systems, completed a Google × MLT Tech Fellowship, and mentored Android developers through Google's partnership programme with Andela.</p>
+<div style="display:flex;gap:18px;flex-wrap:wrap;font:600 16px/1 Outfit,sans-serif"><a href="mailto:samueletsiakoh@beevif.org">samueletsiakoh@beevif.org</a><a href="https://www.linkedin.com/in/samueletsiakoh/" target="_blank" rel="noopener noreferrer" aria-label="Samuel Etsiakoh on LinkedIn, opens in a new tab" style="color:#12202B">LinkedIn ↗</a></div>
+</div>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,180px));justify-content:start;gap:28px 14px">
+<sc-for list="{{ team }}" as="m" hint-placeholder-count="8">
+<button onClick="{{ m.toggle }}" aria-expanded="{{ m.open }}" style="all:unset;cursor:pointer;display:flex;flex-direction:column;gap:12px">
+<div style="aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#E6E1D6;position:relative">
+<img src="{{ m.img }}" alt="{{ m.name }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:{{ m.pos }};display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)" style-hover="transform:scale(1.05)">
+<span style="position:absolute;right:10px;bottom:10px;width:32px;height:32px;border-radius:50%;background:#fff;color:#12202B;display:flex;align-items:center;justify-content:center;font:600 18px/1 Outfit,sans-serif;box-shadow:0 4px 12px rgba(18,32,43,.18)">{{ m.icon }}</span>
+</div>
+<div style="font:700 19px/1.2 Outfit,sans-serif;color:#12202B">{{ m.name }}</div>
+<div style="font-size:16px;line-height:1.4;color:#4A5A66;margin-top:-6px">{{ m.role }}</div>
+<sc-if value="{{ m.open }}" hint-placeholder-val="{{ false }}"><p style="font-size:16px;line-height:1.6;color:#3C4B57;text-wrap:pretty">{{ m.bio }}</p></sc-if>
+</button>
+</sc-for>
+<a href="get-involved.html#volunteer" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;aspect-ratio:4/5;border-radius:20px;background:#12202B;color:#fff;padding:22px" style-hover="background:#0A506F;color:#fff">
+<span style="width:40px;height:40px;border-radius:50%;background:#F4A626;display:flex;align-items:center;justify-content:center;color:#12202B;font:700 22px/1 Outfit,sans-serif">+</span>
+<span style="font:700 24px/1.1 Outfit,sans-serif;letter-spacing:-.02em">Your name here.<br><span style="font:400 16px/1.5 'IBM Plex Sans',sans-serif;color:#B9C6CF">Teach, mentor or advise. Remote welcome.</span></span>
+</a>
+</div>
+
+<div style="margin-top:clamp(56px,7vw,88px);display:flex;flex-direction:column;gap:22px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">PROGRAMME PARTNERS &amp; PLATFORMS</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));border-top:1px solid rgba(18,32,43,.12)">
+<sc-for list="{{ partners }}" as="pt" hint-placeholder-count="6">
+<div style="padding:20px 16px 20px 0;border-bottom:1px solid rgba(18,32,43,.12);display:flex;flex-direction:column;gap:6px">
+<div style="font:700 18px/1.2 Outfit,sans-serif">{{ pt.name }}</div>
+<div style="font-size:15px;color:#4A5A66">{{ pt.role }}</div>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== 09 Get involved ===== -->
+<section id="involved" data-screen-label="09 Get involved" style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px);scroll-margin-top:80px">
+<div style="display:flex;flex-direction:column;gap:18px;max-width:760px;margin-bottom:clamp(36px,5vw,56px)">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">GET INVOLVED</div>
+<h2 style="font:700 clamp(40px,5vw,72px)/1 Outfit,sans-serif;letter-spacing:-.035em;text-wrap:balance">There's a place for you in the nest.</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px">
+<sc-for list="{{ involve }}" as="g" hint-placeholder-count="4">
+<a href="{{ g.href }}" target="{{ g.target }}" style="display:flex;flex-direction:column;gap:16px;padding:28px 26px;border-radius:24px;background:#fff;border:1.5px solid rgba(18,32,43,.1);color:#12202B;min-height:260px" style-hover="border-color:#12202B;color:#12202B">
+<span style="width:46px;height:16px;background:{{ g.color }};clip-path:polygon(0 60%,50% 0,100% 60%,100% 100%,50% 45%,0 100%)"></span>
+<span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;color:#4A5A66">{{ g.who }}</span>
+<span style="font:700 26px/1.08 Outfit,sans-serif;letter-spacing:-.02em">{{ g.name }}</span>
+<span style="font-size:17px;line-height:1.6;color:#3C4B57">{{ g.body }}</span>
+<span style="margin-top:auto;font:600 16px/1 Outfit,sans-serif;color:#0E6F9A">{{ g.cta }} →</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<!-- ===== 10 Partner ===== -->
+<section id="partner" data-screen-label="10 Partner" style="background:#0A506F;color:#fff;position:relative;overflow:hidden;scroll-margin-top:80px">
+<div style="position:absolute;left:-200px;bottom:-460px;width:760px;height:760px;border-radius:50%;border:90px solid rgba(255,255,255,.06)"></div>
+<div style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px);position:relative">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#F4A626;margin-bottom:24px">PARTNER · SPONSOR · DONATE</div>
+<h2 style="font:700 clamp(44px,6.4vw,96px)/.98 Outfit,sans-serif;letter-spacing:-.035em;max-width:12em;text-wrap:balance">This is what we built with nothing. Imagine it <span style="color:#F4A626">with you.</span></h2>
+<p style="margin-top:28px;font-size:clamp(18px,1.6vw,21px);line-height:1.6;color:#CFE2EA;max-width:40em;text-wrap:pretty">Demand is already ahead of capacity. Grants, CSR budgets and public donations turn waiting lists into cohorts, and cohorts into Ghana's next builders.</p>
+
+<div style="margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px">
+<sc-for list="{{ tiers }}" as="t" hint-placeholder-count="3">
+<div style="background:{{ t.bg }};color:{{ t.fg }};border-radius:24px;padding:32px 28px;display:flex;flex-direction:column;gap:18px;min-height:320px">
+<div style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;opacity:.7">{{ t.kicker }}</div>
+<div style="font:700 34px/1.02 Outfit,sans-serif;letter-spacing:-.03em">{{ t.name }}</div>
+<p style="font-size:17px;line-height:1.6;opacity:.85;text-wrap:pretty">{{ t.body }}</p>
+<a href="{{ t.href }}" style="margin-top:auto;align-self:flex-start;padding:15px 22px;border-radius:999px;background:{{ t.btnBg }};color:{{ t.btnFg }};font:600 16px/1 Outfit,sans-serif">{{ t.cta }} →</a>
+</div>
+</sc-for>
+</div>
+
+<p style="margin-top:28px;font-size:18px;line-height:1.6;color:#fff;max-width:44em;text-wrap:pretty;padding:20px 24px;border-radius:18px;border:1px solid rgba(255,255,255,.3)">Plainly: N2I has not yet received a grant, CSR contribution or any other external funding. Everything on this page was delivered without it. Ask us for the funding brief and we will show you what each cohort costs and what it produced.</p>
+<div style="margin-top:48px;display:flex;gap:clamp(24px,4vw,56px);flex-wrap:wrap;font-size:17px;color:#CFE2EA">
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;color:#9FC4D4">PARTNERSHIPS</span><a href="mailto:partnerships@beevif.org" style="color:#F4A626;font:600 20px/1.3 Outfit,sans-serif;overflow-wrap:anywhere" style-hover="color:#fff">partnerships@beevif.org</a></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;color:#9FC4D4">GENERAL</span><a href="mailto:info@beevif.org" style="color:#fff;font:600 20px/1.3 Outfit,sans-serif;overflow-wrap:anywhere" style-hover="color:#F4A626">info@beevif.org</a></div>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;color:#9FC4D4">PHONE</span><a href="tel:+233543687558" style="color:#fff;font:600 20px/1.3 Outfit,sans-serif;overflow-wrap:anywhere" style-hover="color:#F4A626">+233 54 368 7558</a></div>
+</div>
+</div>
+</section>
+
+<!-- ===== 11 Trust &amp; FAQ ===== -->
+<section id="faq" data-screen-label="11 Trust &amp; FAQ" style="max-width:1280px;margin:0 auto;padding:clamp(72px,9vw,128px) clamp(20px,4vw,48px);scroll-margin-top:80px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6vw,88px);align-items:start">
+<div style="display:flex;flex-direction:column;gap:24px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">ACCOUNTABILITY</div>
+<h2 style="font:700 clamp(36px,4.2vw,56px)/1.02 Outfit,sans-serif;letter-spacing:-.035em;text-wrap:balance">Every cedi and every learner, accounted for.</h2>
+<p style="font-size:18px;line-height:1.6;color:#3C4B57;text-wrap:pretty">We report results per programme, publish who completed and who didn't, and protect the young people in our care.</p>
+<div style="display:flex;flex-direction:column;border-top:1px solid rgba(18,32,43,.12)">
+<sc-for list="{{ docs }}" as="d" hint-placeholder-count="4">
+<a href="{{ d.href }}" target="{{ d.target }}" rel="noopener noreferrer" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid rgba(18,32,43,.12);color:#12202B" style-hover="color:#0E6F9A">
+<span style="display:flex;flex-direction:column;gap:4px"><span style="font:600 17px/1.25 Outfit,sans-serif">{{ d.name }}</span><span style="font-size:16px;color:#4A5A66">{{ d.meta }}</span></span>
+<span style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.12em;white-space:nowrap">{{ d.cta }}</span>
+</a>
+</sc-for>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:24px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">FREQUENTLY ASKED</div>
+<div style="display:flex;flex-direction:column;border-top:1.5px solid #12202B">
+<sc-for list="{{ faqs }}" as="q" hint-placeholder-count="6">
+<div style="border-bottom:1px solid rgba(18,32,43,.14)">
+<button onClick="{{ q.toggle }}" aria-expanded="{{ q.open }}" style="all:unset;cursor:pointer;width:100%;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:600 19px/1.3 Outfit,sans-serif;color:#12202B">
+<span>{{ q.q }}</span>
+<span style="flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(18,32,43,.2);display:flex;align-items:center;justify-content:center;font:500 20px/1 Outfit,sans-serif">{{ q.icon }}</span>
+</button>
+<sc-if value="{{ q.open }}" hint-placeholder-val="{{ false }}">
+<p style="padding:0 48px 24px 0;font-size:17px;line-height:1.65;color:#3C4B57;text-wrap:pretty">{{ q.a }}</p>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+<!-- ===== 12 Footer ===== -->
+<footer data-screen-label="12 Footer" style="background:#12202B;color:#B9C6CF">
+<div style="max-width:1280px;margin:0 auto;padding:clamp(48px,6vw,72px) clamp(20px,4vw,48px) 40px;display:flex;flex-direction:column;gap:clamp(36px,5vw,56px)">
+
+<div style="display:flex;flex-wrap:wrap;gap:36px clamp(40px,6vw,88px);min-width:0;align-items:stretch">
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:22px">
+<img src="assets/n2i-lockup-stacked-rev.png" alt="Nestling 2Innovate Initiative" style="width:240px;max-width:100%;height:auto;margin:-24px 0 -16px -32px">
+<p style="font:500 clamp(20px,2vw,24px)/1.35 Outfit,sans-serif;color:#fff;max-width:20em;text-wrap:balance">A free pathway for young Ghanaians, from a first keyboard to a first paid opportunity.</p>
+<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:8px"><span style="background:#fff;border-radius:14px;padding:10px 14px;display:flex"><img src="assets/beevif-logo-crop.png" alt="BEEVIF International" style="height:44px;width:auto;display:block"></span><span style="font-size:16px;line-height:1.5;color:#DCE6EC;flex:1 1 220px;max-width:24em">A programme of the Baiden Etsiakoh Eagle Vision Foundation (BEEVIF), a registered Ghanaian non-profit.</span></div>
+</div>
+<div style="flex:1.3 1 360px;min-width:0;display:flex;flex-direction:column;gap:14px;font-size:17px">
+<div style="position:relative;flex:1;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.2);background:#1B2E3A;min-height:clamp(240px,24vw,300px)">
+<p style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:#DCE6EC;line-height:1.5">Map loading. If it does not appear, use the Get directions button below.</p>
+<!-- Google map. To change the place, edit the q= value in src -->
+<iframe title="Map showing Special Grace Academy, Accra" src="https://www.google.com/maps?q=Special+Grace+Academy+Accra+Ghana&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="position:absolute;inset:0;width:100%;height:100%;border:0;display:block"></iframe>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap">
+<p style="flex:1 1 260px;line-height:1.5;color:#DCE6EC"><strong style="color:#fff">Weekends at Special Grace Academy, Accra.</strong> Courses run mostly online, with limited places in person.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Special+Grace+Academy+Accra+Ghana" target="_blank" rel="noopener noreferrer" aria-label="Get directions to Special Grace Academy in Google Maps, opens in a new tab" style="display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);color:#fff;font:600 16px/1 Outfit,sans-serif;white-space:nowrap" style-hover="background:#fff;color:#12202B">Get directions ↗</a>
+</div>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:{{ footCols }};gap:36px clamp(24px,4vw,56px);padding-top:clamp(32px,4vw,48px);border-top:1px solid rgba(255,255,255,.14)">
+<nav aria-label="Explore" style="display:flex;flex-direction:column;font-size:17px;line-height:1.35;min-width:0">
+<span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;color:#fff;margin-bottom:10px">EXPLORE</span>
+<a href="#story" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Our story</a>
+<a href="#about" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">About and mission</a>
+<a href="#pathway" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Pathway and courses</a>
+<a href="#partnership" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">100M Learners</a>
+<a href="#impact" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Impact</a>
+<a href="#news" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">News</a>
+<a href="#team" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Team</a>
+<a href="#faq" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Questions and accountability</a>
+</nav>
+<nav aria-label="Take part" style="display:flex;flex-direction:column;font-size:17px;line-height:1.35;min-width:0">
+<span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;color:#fff;margin-bottom:10px">TAKE PART</span>
+<a href="get-involved.html#apply" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Apply to learn free</a>
+<a href="get-involved.html#volunteer" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Mentor or teach</a>
+<a href="get-involved.html#partner" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Partner or sponsor</a>
+<a href="get-involved.html#donate" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Donate</a>
+<a href="https://100millionlearners.org" target="_blank" rel="noopener noreferrer" aria-label="100 Million Learners website, opens in a new tab" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">100 Million Learners ↗</a>
+</nav>
+<div style="display:flex;flex-direction:column;font-size:17px;line-height:1.35;min-width:0">
+<span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;color:#fff;margin-bottom:10px">CONTACT</span>
+<span style="padding:7px 0;color:#DCE6EC">Accra, Ghana</span>
+<a href="tel:+233543687558" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">+233 54 368 7558</a>
+<a href="mailto:info@beevif.org" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">info@beevif.org</a>
+<a href="mailto:partnerships@beevif.org" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">partnerships@beevif.org</a>
+<a href="get-involved.html#contact" style="margin-top:12px;align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:#fff;color:#12202B;font:600 16px/1 Outfit,sans-serif" style-hover="background:#F4A626;color:#12202B">Send us a message →</a>
+</div>
+<nav aria-label="Social media" style="display:flex;flex-direction:column;font-size:17px;line-height:1.35;min-width:0">
+<span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em;color:#fff;margin-bottom:10px">FOLLOW US</span>
+<a href="https://www.linkedin.com/company/nestling-2innovate-initiative/" target="_blank" rel="noopener noreferrer" aria-label="Nestling 2Innovate Initiative on LinkedIn, opens in a new tab" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">LinkedIn · N2I ↗</a>
+<a href="https://www.linkedin.com/company/baiden-etsiakoh-eagle-vision-foundation/" target="_blank" rel="noopener noreferrer" aria-label="BEEVIF on LinkedIn, opens in a new tab" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">LinkedIn · BEEVIF ↗</a>
+<a href="https://web.facebook.com/p/Baiden-Etsiakoh-Eagle-Vision-Foundation-Beevif-61583358063517/" target="_blank" rel="noopener noreferrer" aria-label="BEEVIF on Facebook, opens in a new tab" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Facebook ↗</a>
+<a href="https://www.instagram.com/beevif_official" target="_blank" rel="noopener noreferrer" aria-label="BEEVIF on Instagram, opens in a new tab" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">Instagram ↗</a>
+<a href="https://youtube.com/@beevifofficial" target="_blank" rel="noopener noreferrer" aria-label="BEEVIF on YouTube, opens in a new tab" style="color:#DCE6EC;padding:7px 0;overflow-wrap:anywhere" style-hover="color:#fff;text-decoration:underline">YouTube ↗</a>
+</nav>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px clamp(24px,5vw,64px);padding:clamp(22px,3vw,32px);border-radius:24px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)">
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:6px">
+<span style="font:700 24px/1.2 Outfit,sans-serif;color:#fff">Follow the flight.</span>
+<span style="font-size:17px;line-height:1.5;color:#DCE6EC">A short update after every cohort: results, stories and what's next. No spam.</span>
+</div>
+<div style="flex:1 1 340px;min-width:0;max-width:560px">
+<sc-if value="{{ notSubscribed }}" hint-placeholder-val="{{ true }}">
+<!-- Newsletter sign-up. Sends through n2i-backend.js -->
+<form onSubmit="{{ subscribe }}" style="display:flex;gap:10px;flex-wrap:wrap">
+<input type="text" tabIndex="-1" autoComplete="off" aria-hidden="true" value="{{ nlHp }}" onChange="{{ setNlHp }}" style="position:absolute;left:-9999px;width:1px;height:1px">
+<input type="email" required="required" placeholder="you@example.com" aria-label="Email address" autoComplete="email" value="{{ nlEmail }}" onChange="{{ setNlEmail }}" style="flex:1 1 220px;min-width:0;min-height:54px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:400 17px 'IBM Plex Sans',sans-serif">
+<button type="submit" style="min-height:54px;padding:0 26px;border-radius:999px;border:none;background:#F4A626;color:#12202B;font:600 17px/1 Outfit,sans-serif;cursor:pointer" style-hover="background:#fff">{{ nlCta }}</button>
+</form>
+<p style="margin-top:12px;font-size:15px;line-height:1.5;color:#DCE6EC">By subscribing you agree to our <a href="policies.html#privacy" style="color:#fff;text-decoration:underline">privacy notice</a>. To leave the list, write to info@beevif.org.</p>
+<sc-if value="{{ nlErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin-top:8px;font:600 17px/1.5 Outfit,sans-serif;color:#FFB4A6">We could not add you just now. Please try again, or <a href="{{ nlMailto }}" style="color:#fff;text-decoration:underline">sign up by email</a>.</p></sc-if>
+</sc-if>
+<sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}">
+<span role="status" style="font:600 18px/1.4 Outfit,sans-serif;color:#6FD3AE">{{ nlDone }}</span>
+</sc-if>
+</div>
+</div>
+</div>
+<div style="max-width:1280px;margin:0 auto;padding:24px clamp(20px,4vw,48px) 40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1)">
+<div style="display:flex;align-items:center;gap:28px;flex-wrap:wrap">
+<span style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.22em">OUTREACH PARTNER OF</span>
+<img src="assets/100m-h-rev.png" alt="100 Million Learners" style="height:24px;width:auto;opacity:.9">
+<img src="assets/tbird-asu-rev.png" alt="Thunderbird · ASU" style="height:22px;width:auto;opacity:.9;max-width:100%">
+</div>
+<span style="font-size:15px;display:flex;gap:8px 20px;flex-wrap:wrap;align-items:center"><span>© 2026 BEEVIF · Nestling 2Innovate Initiative</span><a href="policies.html#privacy" style="color:#B9C6CF;text-decoration:underline">Privacy</a><a href="policies.html#safeguarding" style="color:#B9C6CF;text-decoration:underline">Safeguarding</a><a href="policies.html#accessibility" style="color:#B9C6CF;text-decoration:underline">Accessibility</a><a href="policies.html#security" style="color:#B9C6CF;text-decoration:underline">Security</a></span>
+</div>
+<div style="display:flex;height:6px"><div style="flex:1;background:#F4A626"></div><div style="flex:1;background:#21A97C"></div><div style="flex:1;background:#2E9BC6"></div></div>
+</footer>
+</div>
+<sc-if value="{{ showTop }}" hint-placeholder-val="{{ false }}">
+<a href="#top" aria-label="Back to top" style="position:fixed;right:20px;bottom:20px;z-index:60;width:56px;height:56px;border-radius:50%;background:#12202B;color:#fff;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font:600 22px/1 Outfit,sans-serif;box-shadow:0 12px 28px -10px rgba(18,32,43,.5)" style-hover="background:#0E6F9A;color:#fff">↑</a>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showAnnouncement&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Page&quot;},&quot;motion&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Page&quot;},&quot;startStage&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Nest&quot;,&quot;Wings&quot;,&quot;Flight&quot;],&quot;default&quot;:&quot;Wings&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Pathway&quot;}}">
+class Component extends DCLogic {
+  state = { w: typeof window !== 'undefined' ? window.innerWidth : 1280, menu: false, p: 0, stage: null, faq: 0, subscribed: false, member: -1, sy: 0, prog: 0, zoom: 1, hc: false, noMotion: false, a11yOpen: false, nlEmail: '', nlHp: '', nlBusy: false, nlErr: false, nlMode: '' };
+  statsRef = React.createRef();
+  // Runs once when the page loads: listeners, saved accessibility choices, animations
+  componentDidMount() {
+    this.onS = () => { const d = document.documentElement; const y = window.scrollY; const max = d.scrollHeight - window.innerHeight; this.setState({ sy: y, prog: max > 0 ? y / max : 0 }); };
+    window.addEventListener('scroll', this.onS, { passive: true }); this.onS();
+    let a = {}; try { a = JSON.parse(localStorage.getItem('n2i-a11y') || '{}'); } catch (e) {}
+    const reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    const noMotion = a.m === true || (a.m === undefined && reduce);
+    this.setState({ zoom: a.z || 1, hc: !!a.c, noMotion });
+    this.noMotion0 = noMotion;
+    if (!noMotion) this.setupReveal();
+    this.onR = () => this.setState({ w: window.innerWidth });
+    window.addEventListener('resize', this.onR);
+    const run = () => {
+      if (this.props.motion === false || this.noMotion0) return this.setState({ p: 1 });
+      const t0 = performance.now();
+      const tick = (t) => { const k = Math.min(1, (t - t0) / 1600); this.setState({ p: 1 - Math.pow(1 - k, 3) }); if (k < 1) this.raf = requestAnimationFrame(tick); };
+      this.raf = requestAnimationFrame(tick);
+    };
+    const el = this.statsRef.current;
+    if (el && 'IntersectionObserver' in window) {
+      this.io = new IntersectionObserver((es) => { if (es.some(e => e.isIntersecting)) { this.io.disconnect(); run(); } }, { threshold: 0.3 });
+      this.io.observe(el);
+    } else run();
+  }
+  // Fade-and-rise animation as elements scroll into view
+  setupReveal() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (this.props.motion === false || reduce || !('IntersectionObserver' in window)) return;
+    const sel = 'section h1, section h2, section > div > p, section > div > div > p, section article, section figure, section button, #about img, section > div > div > div, footer > div > div';
+    const els = Array.from(document.querySelectorAll(sel)).filter((el, i, a) => !a.some(o => o !== el && o.contains(el) && a.indexOf(o) < i));
+    this.rio = new IntersectionObserver((entries) => {
+      let k = 0;
+      entries.forEach(e => { if (!e.isIntersecting) return; const el = e.target; const d = Math.min(k++ * 70, 420);
+        el.style.transitionDelay = d + 'ms'; el.style.opacity = '1'; el.style.transform = 'none';
+        setTimeout(() => { el.style.transitionDelay = ''; el.style.transition = ''; el.style.transform = ''; el.style.opacity = ''; }, 1000 + d); this.rio.unobserve(el); });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    this.revealEls = els;
+    els.forEach(el => { el.style.opacity = '0'; el.style.transform = 'translateY(28px)'; el.style.transition = 'opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1), box-shadow .35s'; this.rio.observe(el); });
+  }
+  // Saves text size, contrast and animation choices so every page remembers them
+  saveA11y(patch) {
+    this.setState(patch, () => { try { localStorage.setItem('n2i-a11y', JSON.stringify({ z: this.state.zoom, c: this.state.hc, m: this.state.noMotion })); } catch (e) {} });
+    if (patch.noMotion) { this.rio && this.rio.disconnect(); (this.revealEls || []).forEach(el => { el.style.transition = ''; el.style.transform = ''; el.style.opacity = ''; }); cancelAnimationFrame(this.raf); this.setState({ p: 1 }); }
+  }
+  componentWillUnmount() { window.removeEventListener('scroll', this.onS); this.rio && this.rio.disconnect(); window.removeEventListener('resize', this.onR); this.io && this.io.disconnect(); cancelAnimationFrame(this.raf); }
+
+  dot(size, color, style, anim, delay) {
+    const motion = this.props.motion !== false && !this.state.noMotion;
+    return React.createElement('div', { 'aria-hidden': true, key: color + size + delay, style: Object.assign({ position: 'absolute', width: size, aspectRatio: '1', borderRadius: '50%', background: color, animation: motion ? `${anim} ${6 + delay}s ease-in-out ${-delay}s infinite` : 'none' }, style) });
+  }
+
+  // Everything the page template reads: content lists, state and click handlers
+  renderVals() {
+    const { w, menu, p } = this.state;
+    const zoomV = this.state.zoom || 1;
+    const wide = w / zoomV >= 1200;
+    const stageIdx = this.state.stage ?? ({ Nest: 0, Wings: 1, Flight: 2 }[this.props.startStage] ?? 1);
+    const h = React.createElement;
+
+    const statDefs = [[23, '', 'Learners trained since June 2025'], [17, '', 'Certificates earned'], [74, '%', 'Completion rate'], [52, '%', 'Girls (12 of 23)']];
+    const stats = statDefs.map(([v, suf, label]) => ({ display: Math.round(v * p) + suf, label }));
+
+    const stageData = [
+      { name: 'Nest', tag: 'First keyboard.', color: '#21A97C', accent: '#127A58', accentDark: '#6FD3AE', body: 'A safe, structured start for school-age children and out-of-school youth. Digital foundations, first lines of code and a first look at how AI works.', items: ['Digital foundations', 'Intro to code', 'AI literacy'] },
+      { name: 'Wings', tag: 'Real projects.', color: '#2E9BC6', accent: '#0E6F9A', accentDark: '#8FD0EA', body: 'Cohort programmes in web development, AI/ML and entrepreneurship, with certificates from Google, Deloitte × SuaCode and Thunderbird\'s 100M Learners courses.', items: ['Responsive web design', 'Google Gemini (K12)', 'Entrepreneurship'] },
+      { name: 'Flight', tag: 'First paid opportunity.', color: '#F4A626', accent: '#B46F00', accentDark: '#F4A626', body: 'A portfolio of proven work, virtual internships and job simulations with global firms, and a first paid opportunity or venture of their own.', items: ['Portfolio', 'Virtual internships', 'Paid work'] },
+    ];
+    const stages = stageData.map((s, i) => {
+      const on = i === stageIdx;
+      return { ...s, on, n: '0' + (i + 1), select: () => this.setState({ stage: i }),
+        bg: on ? '#12202B' : '#FFFFFF', fg: on ? '#FFFFFF' : '#12202B', border: on ? '#12202B' : 'rgba(18,32,43,.1)',
+        accentText: on ? s.accentDark : s.accent, chip: on ? 'rgba(255,255,255,.3)' : 'rgba(18,32,43,.18)' };
+    });
+
+    const programmes = [
+      { level: 'BOOTCAMP', color: '#2E9BC6', name: 'Entrepreneurship & Business Essentials', body: 'A short, skills-focused introduction to core entrepreneurship and business concepts. For learners with limited time or prior exposure.' },
+      { level: 'FOUNDATIONAL', color: '#21A97C', name: 'Global Entrepreneurship & Innovation Foundations', body: 'A multi-module programme that builds durable entrepreneurship and innovation skills across core competencies.' },
+      { level: 'INTERMEDIATE · 5 COURSES', color: '#F4C430', name: 'Intermediate Program', body: 'Deepens entrepreneurship and leadership skills with academic-grade coursework, and the option to earn undergraduate credit.' },
+      { level: 'ADVANCED · 5 COURSES', color: '#8DB33A', name: 'Advanced Program', body: 'Graduate-level courses in leadership, management and strategy, with academic credit toward a master\'s degree.' },
+    ];
+
+    const rowData = [
+      ['Responsive Web Design', 'Web development · 2025', 2, 0, 2],
+      ['Deloitte Switzerland × SuaCode', 'Coding · 2025', 2, 4, 1],
+      ['Google Gemini Certificate (K12) · Cohort 1', 'AI/ML · 2026', 5, 1, 5],
+      ['Google Gemini Certificate (K12) · Cohort 2', 'AI/ML · 2026', 3, 6, 9],
+    ];
+    const rows = rowData.map(([name, meta, g, b, d]) => {
+      const n = g + b, pc = Math.round(d / n * 100);
+      return { name, meta, split: `${g} girl${g === 1 ? '' : 's'} · ${b} boy${b === 1 ? '' : 's'} · ${n} learners`, girlsW: (g / n * 100) + '%', done: `${d}/${n}`, pct: pc + '%', pctW: (pc * p) + '%' };
+    });
+
+    const firms = ['Mastercard', 'Deloitte', 'Red Bull', 'Skyscanner', 'Electronic Arts', 'Pfizer', 'Third Bridge', 'BNY', 'Siemens', 'Datacom', 'Bloomberg', 'Accenture', 'CBRE', 'Boston Consulting Group'];
+    const motion = this.props.motion !== false && !this.state.noMotion;
+    const firmEls = [...firms, ...firms].map((f, i) => h('span', { key: i, style: { display: 'inline-flex', alignItems: 'center', gap: 40, font: '600 clamp(20px,2.2vw,28px)/1 Outfit, sans-serif', color: '#12202B', letterSpacing: '-.01em', whiteSpace: 'nowrap' } }, f, h('span', { style: { width: 8, height: 8, borderRadius: '50%', background: ['#F4A626', '#21A97C', '#2E9BC6', '#E5593C'][i % 4] } })));
+    const marquee = h('div', { style: { display: 'flex', gap: 40, width: 'max-content', animation: motion ? 'n2iMarquee 48s linear infinite' : 'none' } }, firmEls);
+
+    const tiers = [
+      { kicker: 'INDIVIDUALS', name: 'Back a learner', body: 'Fund one young person\'s journey from Nest to Flight: devices, data and mentorship on the way to their first paid work.', cta: 'Donate', href: 'get-involved.html#donate', bg: 'rgba(255,255,255,.08)', fg: '#fff', btnBg: '#fff', btnFg: '#0A506F' },
+      { kicker: 'CSR & COMPANIES', name: 'Back a cohort', body: 'Sponsor a full cohort in web development, AI/ML or entrepreneurship. Your teams can mentor, set projects and host internships.', cta: 'Sponsor a cohort', href: 'get-involved.html#partner', bg: '#F4A626', fg: '#12202B', btnBg: '#12202B', btnFg: '#fff' },
+      { kicker: 'FOUNDATIONS & GRANTS', name: 'Back the whole pathway', body: 'Multi-year funding that lets N2I hire its first team, open more places and take Nest, Wings and Flight beyond Accra.', cta: 'Start a conversation', href: 'get-involved.html#partner', bg: '#fff', fg: '#12202B', btnBg: '#0A506F', btnFg: '#fff' },
+    ];
+
+    // CONTENT: the four values in the About section
+    const values = [
+      { n: '01', name: 'Access first', body: 'Every programme is free to learners. Cost should never decide who gets a way in.' },
+      { n: '02', name: 'Girls in the room', body: 'More than half of our learners so far are girls. We recruit and design for that on purpose.' },
+      { n: '03', name: 'Proof over promises', body: 'Learners leave with certificates, portfolios and real project work they can show an employer.' },
+      { n: '04', name: 'Rooted in community', body: 'We teach where learners already are, alongside the schools and families who know them best.' },
+    ];
+    // CONTENT: team members as [name, role, photo file, photo focus point, short bio]
+    const teamData = [
+      ['Edwin Kpodzro','Director of Innovation & Growth','edwin-kpodzro.png','50% 30%','Ph.D. and M.S. in Mechanical Engineering, Purdue University. Senior Associate at Innosight. Guides N2I\'s growth from pilots into a lasting innovation pipeline.'],
+      ['Surya J S','Grant Manager','surya-js-web.jpg','50% 25%','Leads grant research, funding strategy, project coordination and partnership development. Background in customer success, product research and UX.'],
+      ['Helina Commey','Administrator','helina-commey-web.jpg','50% 25%','University of Ghana Business School graduate in Business Analytics. Runs the learner journey from application and selection to onboarding and support.'],
+      ['Sandra Boakye Boaitey','Operations Manager','sandra-boakye-boaitey-web.jpg','50% 25%','Procurement and supply chain professional who keeps day-to-day programme operations running smoothly.'],
+      ['Xornam Kumordzie','Project Coordinator & Learning Community Manager','xornam-kumordzie.jpeg','50% 25%','B.Ed. and M.Ed. in Mathematics Education, TEFL certified. Facilitates digital skills training and mentoring.'],
+      ['Juliana Naa Ode Hammond','Student Success Coordinator','juliana-naa-ode-hammond-web.jpg','50% 22%','IB educator and information professional, MPhil and MA in Information Studies. Builds an inclusive, supportive environment for learners.'],
+      ['Mina Ama Mokani','Diversity, Equity & Inclusion Coordinator','mina-ama-mokani-web.jpg','50% 25%','Psychology graduate and behavioural therapist. Keeps N2I accessible and welcoming for every learner.'],
+      ['Nathaniel Adika','Digital Skills Trainer','nathaniel-adika.jpeg','50% 30%','Computer engineering graduate, University of Ghana, and software engineer. Helps learners build real, working software.'],
+      ['Abdul Rashid Boyefio','Digital Skills Trainer','abdul-rashid-boyefio-web.jpg','50% 25%','Certified UNESCO Ethics Teacher Trainer with experience in IT operations, STEM education and web development.'],
+      ['Judah Birhanu Solomon','Digital Skills Trainer','judah-birhanu-solomon-web.jpg','50% 25%','STEAM Facilitator at Ghana International School. Coached its robotics team to 2nd place in the AI for Good Robotics Competition.'],
+      ['Irene Obeng','Programme Coordinator, Media','irene-obeng-web.jpg','50% 22%','Medical doctor who coordinates N2I\'s graphic design, media production and social media.'],
+      ['Chioma Osanebi','Social Media Manager','chioma-osanebi-web.jpg','50% 25%','Computer Science student and Computer Science Society President at Lancaster University Ghana. Shares N2I\'s story online.'],
+      ['Fredrick Stephanie','Graphics Designer & Website Developer','fredrick-stephanie.jpg','50% 25%','Computer Science student at Lancaster University Ghana. Designs N2I\'s graphics and maintains the website.'],
+      ['Prince Kweku Entsie','Program Advisor','prince-kweku-entsie.jpeg','50% 25%','Master\'s in Education Management and Administration. Advises on programme design and academic direction.'],
+      ['Mawunyo Kwasi Kutor','Program Advisor','mawunyo-kwasi-kutor.jpeg','50% 30%','Software engineer and digital transformation specialist. Guides N2I\'s technical direction across software, cybersecurity, cloud and AI.'],
+    ];
+    const team = teamData.map(([name, role, file, pos, bio], i) => ({ name, role, pos, bio, img: 'assets/team/' + file, open: this.state.member === i, icon: this.state.member === i ? '−' : '+', toggle: () => this.setState(s => ({ member: s.member === i ? -1 : i })) }));
+    // CONTENT: news and success story cards
+    const news = [
+      { tag: 'SUCCESS STORY · 2025', color: '#21A97C', title: 'Daniel Penyah completes Deloitte Switzerland × SuaCode', body: 'Daniel earned his SuaCode.ai Certificate of Completion in Intro to Programming (Nov 2025) through N2I\'s coding programme.', img: 'assets/news/daniel-penyah-web.jpg', pos: '50% 22%', alt: 'Daniel Penyah holding his certificates' },
+      { tag: 'SUCCESS STORY · 2026', color: '#2E9BC6', title: 'Lauren Patterson: from SGA graduate to web designer', body: 'freeCodeCamp Responsive Web Design certified, with virtual job simulations at BCG and City Century Solicitors.', img: 'assets/news/lauren-patterson.jpg', pos: '50% 25%', alt: 'Lauren Patterson' },
+      { tag: 'SUCCESS STORY · 2026', color: '#F4A626', title: 'Trudy Kanbong earns Google Gemini (K12) certification', body: 'Fresh from her BECE, Trudy became one of the first Gemini Certified Students in Ghana through N2I\'s AI literacy cohort.', img: 'assets/news/trudy-kanbong.jpg', pos: '50% 25%', alt: 'Trudy Kanbong' },
+      { tag: 'SUCCESS STORY · 2026', color: '#E5593C', title: 'Sawda Kareem joins Ghana\'s first Gemini-certified students', body: 'Sawda completed the Google Gemini Certified Student (K12) qualification with N2I and Special Grace Academy.', img: 'assets/news/sawda-kareem.jpg', pos: '50% 25%', alt: 'Sawda Kareem' },
+      { tag: 'MILESTONE · 2026', color: '#21A97C', title: 'Cohort 2: nine of nine certified', body: 'Every learner in our second Google Gemini (K12) cohort completed and earned their certificate. A 100% completion rate.', img: 'assets/photo-gemini-certs-web.jpg', pos: '50% 45%', alt: 'N2I Gemini cohort holding certificates' },
+      { tag: 'TEDxTAIFA · 17 OCTOBER 2026', color: '#2E9BC6', title: '"The children who build": Samuel Etsiakoh at TEDxTaifa', body: 'At ICGC The Strong Tower, under the theme Resurgence, our founder asked what happens to a curious child when nobody hands them anything to build with.', img: 'assets/news/samuel-tedx-taifa.jpeg', pos: '50% 35%', alt: 'Samuel Etsiakoh speaking on the TEDxTaifa stage' },
+    ];
+    // CONTENT: programme partners and platforms
+    const partners = [
+      { name: 'Thunderbird School of Global Management', role: '100M Learners programme lead' },
+      { name: 'Arizona State University', role: '100M Learners' },
+      { name: 'Special Grace Academy', role: 'Partner school, Accra' },
+      { name: 'St John\'s Grammar Senior High School', role: 'Partner school, Accra' },
+      { name: 'Google for Education', role: 'Gemini Certificate (K12)' },
+      { name: 'Deloitte Switzerland × SuaCode', role: 'Coding programme' },
+      { name: 'freeCodeCamp', role: 'Responsive Web Design' },
+    ];
+    // CONTENT: the four Get involved cards and where each one links
+    const involve = [
+      { who: 'LEARNERS', name: 'Join the next cohort', body: 'Mostly online, with a limited number of weekend places in person at Special Grace Academy. No fees and no experience needed.', cta: 'Apply', href: 'get-involved.html#apply', target: '_self', color: '#21A97C' },
+      { who: 'ANYONE, ANYWHERE', name: 'Learn with 100M Learners', body: 'Self-paced Thunderbird courses online, in up to 40 languages, at no cost to you.', cta: 'Register', href: 'https://100millionlearners.org', target: '_blank', color: '#2E9BC6' },
+      { who: 'PROFESSIONALS', name: 'Mentor or teach', body: 'Give an hour a month to review projects, run a session or advise a learner\'s first venture.', cta: 'Volunteer', href: 'get-involved.html#volunteer', target: '_self', color: '#F4A626' },
+      { who: 'SCHOOLS & EMPLOYERS', name: 'Host a cohort or intern', body: 'Offer a classroom, a project brief or an internship and become part of the Flight stage.', cta: 'Get in touch', href: 'get-involved.html#partner', target: '_self', color: '#E5593C' },
+    ];
+    // CONTENT: accountability documents and their links
+    const docs = [
+      { name: 'Impact report · June 2025 to August 2026', meta: 'Per-programme results, completion and gender split', cta: 'VIEW ↗', href: 'assets/n2i-impact-report-2025-26.jpg', target: '_blank' },
+      { name: 'Child safeguarding policy', meta: 'Adopted by the BEEVIF Board on 1 September 2026, before the first lesson of the new cohort', cta: 'READ →', href: 'policies.html#safeguarding', target: '_self' },
+      { name: 'BEEVIF registration', meta: 'Registered Ghanaian non-profit · certificate on request', cta: 'READ →', href: 'policies.html#registration', target: '_self' },
+      { name: 'Privacy and photo consent', meta: 'How we handle learner data and images', cta: 'READ →', href: 'policies.html#privacy', target: '_self' },
+      { name: 'Funding brief', meta: 'What a cohort costs and what it produces', cta: 'REQUEST →', href: 'get-involved.html#contact', target: '_self' },
+    ];
+    // CONTENT: frequently asked questions as [question, answer]
+    const faqData = [
+      ['Is N2I really free for learners?', 'Yes. Every N2I course, and every 100 Million Learners course we support, is at no cost to learners.'],
+      ['Who can join?', 'Junior high and senior high students for web development and AI/ML. Senior high graduates and university students for the entrepreneurship bootcamp. You do not need any experience. 100 Million Learners courses are also open online to adults of any age.'],
+      ['How do you keep children safe?', 'Our child safeguarding policy was adopted by the BEEVIF Board on 1 September 2026, before the first lesson of the new cohort. We work through partner schools, and you can ask us for the policy at any time.'],
+      ['Where do sessions take place?', 'Mostly online, so learners can join from home. A limited number of learners can also join in person on weekends at Special Grace Academy (K-9), our partner school in Accra. Thunderbird\'s 100 Million Learners courses are online and self-paced.'],
+      ['Has N2I received funding before?', 'No. Up to now N2I has run without a grant, CSR contribution or any external funding. That is why we publish every programme result, including the one where only one learner in six finished.'],
+      ['Is N2I a registered charity?', 'N2I is the flagship programme of the Baiden Etsiakoh Eagle Vision Foundation (BEEVIF), a registered non-profit in Ghana. Registration details are available on request.'],
+      ['Can my company do more than give money?', 'Yes. Your team can mentor learners, set a real project brief, host an internship or sponsor a named cohort. Write to partnerships@beevif.org.'],
+      ['I find websites hard to use. Can I get help?', 'Yes. Use the buttons at the top of the page to make the text bigger, raise the contrast or stop the animations. You can also call us on +233 54 368 7558 and we will help you by phone.'],
+    ];
+    const faqs = faqData.map(([q, a], i) => ({ q, a, open: this.state.faq === i, icon: this.state.faq === i ? '−' : '+', toggle: () => this.setState(s => ({ faq: s.faq === i ? -1 : i })) }));
+
+    // CONTENT: the four pipeline leaks in Our story
+    const leaks = [
+      { n: '01', name: 'Curiosity', leak: 'leaks when there is nothing to touch.', stage: 'Nest.', fix: 'Hands on a keyboard and a first line of code.', color: '#21A97C' },
+      { n: '02', name: 'Skill', leak: 'leaks when there is nothing to build.', stage: 'Wings.', fix: 'Cohort projects in web development, AI/ML and entrepreneurship.', color: '#2E9BC6' },
+      { n: '03', name: 'Confidence', leak: 'leaks when there is no proof.', stage: 'Wings.', fix: 'Certificates and a portfolio a learner can show.', color: '#2E9BC6' },
+      { n: '04', name: 'Opportunity', leak: 'leaks when nobody connects you to the people who would hire you.', stage: 'Flight.', fix: 'Virtual internships, job simulations and a first paid opportunity.', color: '#F4A626' },
+    ];
+    // CONTENT: the three course cards
+    const courses = [
+      { name: 'Web development', color: '#2E9BC6', body: 'Learners build and publish responsive websites with HTML and CSS, then add them to a portfolio they own.', who: 'Junior high and senior high students', proof: 'freeCodeCamp Responsive Web Design certification and a live portfolio' },
+      { name: 'AI and machine learning', color: '#21A97C', body: 'How AI works, how to use it well and safely, and how to build with it. On our Raspberry Pi course, one teenager built four software projects, including an AI project.', who: 'Junior high and senior high students', proof: 'Google Gemini Certified Student (K12) certificate' },
+      { name: 'Entrepreneurship', color: '#F4A626', body: 'Business and innovation essentials through Thunderbird\'s 100 Million Learners courses, with N2I supporting every cohort.', who: 'Senior high graduates and university students', proof: 'Thunderbird digital badge and certificate' },
+    ];
+    // CONTENT: updates after the impact report period
+    const since = [
+      { date: '1 SEPTEMBER 2026', title: 'Safeguarding comes first', body: 'The BEEVIF Board adopted a child safeguarding policy before the first lesson of the new cohort on 3 September.' },
+      { date: 'SEPTEMBER 2026', title: 'St John\'s Grammar joins, and new tracks open', body: 'About 20 students from St John\'s Grammar Senior High School joined our third Google Gemini cohort. Those who have finished are now on the web development and AI tracks.' },
+      { date: 'OCTOBER 2026', title: '50+ applicants for 20 places', body: 'Our first free entrepreneurship bootcamp with Thunderbird\'s 100 Million Learners initiative opened for senior high graduates and university students.' },
+    ];
+    const zs = [[1, 'Standard text size', '15px'], [1.15, 'Larger text', '18px'], [1.3, 'Largest text', '21px']];
+    const sizes = zs.map(([z, aria, fs]) => { const on = Math.abs(zoomV - z) < 0.01; return { aria, fs, on, bg: on ? '#12202B' : '#fff', fg: on ? '#fff' : '#12202B', set: () => this.saveA11y({ zoom: z }) }; });
+    const hc = this.state.hc, nm = this.state.noMotion;
+
+    return {
+      a11yCompact: w / zoomV < 760, a11yWide: w / zoomV >= 760, a11yOpen: this.state.a11yOpen, showA11y: w / zoomV >= 760 || this.state.a11yOpen, a11yIcon: this.state.a11yOpen ? '−' : '+', toggleA11y: () => this.setState(s => ({ a11yOpen: !s.a11yOpen })),
+      // Footer link columns: four on wide screens, two on tablets, one on phones
+      footCols: w / zoomV >= 1100 ? 'repeat(4,minmax(0,1fr))' : w / zoomV >= 560 ? 'repeat(2,minmax(0,1fr))' : 'minmax(0,1fr)',
+      leaks, courses, since, sizes, zoom: zoomV, contrastFilter: hc ? 'contrast(1.3) saturate(1.05)' : 'none',
+      hcOn: hc, hcState: hc ? 'on' : 'off', hcBg: hc ? '#12202B' : '#fff', hcFg: hc ? '#fff' : '#12202B', toggleHc: () => this.saveA11y({ hc: !hc }),
+      motionOff: nm, motionState: nm ? 'off' : 'on', moBg: nm ? '#12202B' : '#fff', moFg: nm ? '#fff' : '#12202B', toggleMotion: () => this.saveA11y({ noMotion: !nm }),
+      firmsLabel: 'Virtual internships and job simulations completed with: ' + firms.join(', '),
+      values, team, news, partners, headerShadow: this.state.sy > 8 ? '0 10px 30px -18px rgba(18,32,43,.35)' : 'none', progress: (this.state.prog * 100).toFixed(2) + '%', showTop: this.state.sy > 900, involve, docs, faqs,
+      subscribed: this.state.subscribed, notSubscribed: !this.state.subscribed,
+      nlEmail: this.state.nlEmail, setNlEmail: (e) => this.setState({ nlEmail: e.target.value }), nlHp: this.state.nlHp, setNlHp: (e) => this.setState({ nlHp: e.target.value }),
+      nlCta: this.state.nlBusy ? 'Adding you' : 'Subscribe', nlErr: this.state.nlErr,
+      nlMailto: 'mailto:info@beevif.org?subject=' + encodeURIComponent('Newsletter sign-up') + '&body=' + encodeURIComponent('Please add ' + this.state.nlEmail + ' to the N2I updates list.'),
+      nlDone: this.state.nlMode === 'api' ? 'Thank you. You are on the list.' : 'Your email app has opened. Press send there to join the list.',
+      // Newsletter: sends to the backend if connected, otherwise opens the visitor's email app
+      subscribe: (e) => {
+        e.preventDefault();
+        if (this.state.nlBusy) return;
+        const email = this.state.nlEmail.trim();
+        const mailto = 'mailto:info@beevif.org?subject=' + encodeURIComponent('Newsletter sign-up') + '&body=' + encodeURIComponent('Please add ' + email + ' to the N2I updates list.');
+        if (!(window.N2I && window.N2I.hasEndpoint())) { this.setState({ subscribed: true, nlMode: 'mailto' }); try { window.location.href = mailto; } catch (err) {} return; }
+        this.setState({ nlBusy: true, nlErr: false });
+        window.N2I.submit('newsletter', { email, website: this.state.nlHp })
+          .then(() => this.setState({ nlBusy: false, subscribed: true, nlMode: 'api' }))
+          .catch(() => this.setState({ nlBusy: false, nlErr: true }));
+      },
+      wide, narrow: !wide, menuOpen: !wide && menu, menuLabel: menu ? 'Close' : 'Menu',
+      toggleMenu: () => this.setState(s => ({ menu: !s.menu })), closeMenu: () => this.setState({ menu: false }),
+      showAnnouncement: this.props.showAnnouncement ?? true,
+      statsRef: this.statsRef, stats, stages, programmes, rows, marquee, tiers,
+      heroDots: [this.dot('11%', '#F4A626', { left: '44.5%', top: '0%' }, 'n2iFloat', 0), this.dot('5%', '#E5593C', { left: '64%', top: '-1%' }, 'n2iDrift', 2)],
+      partnerDots: [this.dot(84, '#F4A626', { right: '9%', top: 70 }, 'n2iFloat', 1), this.dot(34, '#E5593C', { right: '4%', top: 40 }, 'n2iDrift', 3)],
+    };
+  }
+}
+</script>
+</body>
+</html>

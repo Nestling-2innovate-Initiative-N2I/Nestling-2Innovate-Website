@@ -1,0 +1,430 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 8 >>
+endobj
+5 0 obj
+<< /Length 2578 >>
+stream
+0.957 0.651 0.149 rg 0 834 198.3 8 re f
+0.129 0.663 0.486 rg 198.3 834 198.3 8 re f
+0.18 0.608 0.776 rg 396.6 834 198.4 8 re f
+0.071 0.125 0.169 rg 0 502 595 332 re f
+BT /F2 10 Tf 0.957 0.651 0.149 rg 56.0 692.0 Td (NESTLING 2INNOVATE INITIATIVE) Tj ET
+BT /F2 32 Tf 1 1 1 rg 56.0 648.0 Td (Website setup and) Tj ET
+BT /F2 32 Tf 1 1 1 rg 56.0 610.0 Td (hosting guide) Tj ET
+BT /F1 12 Tf 0.86 0.90 0.93 rg 56.0 576.0 Td (From this package to a live site on Cloudflare, with working forms.) Tj ET
+BT /F1 12 Tf 0.071 0.125 0.169 rg 56.0 434.6 Td (This guide takes you from the downloaded package to a live website at) Tj ET
+BT /F1 12 Tf 0.071 0.125 0.169 rg 56.0 417.2 Td (nestling2innovate.org. You do not need to write any code. Allow about 45 minutes.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 381.2 Td (What you will do) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 362.0 Td (1.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 362.0 Td (Check what is in the package) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 342.8 Td (2.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 342.8 Td (Switch on the free backend so forms and newsletter sign-ups are saved) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 323.6 Td (3.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 323.6 Td (Connect the website to the backend) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 304.4 Td (4.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 304.4 Td (Put the website live on Cloudflare Pages) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 285.2 Td (5.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 285.2 Td (Connect the nestling2innovate.org domain) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 266.0 Td (6.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 266.0 Td (Test everything, then keep it up to date) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 240.0 Td (What you need) Tj ET
+0.129 0.663 0.486 rg 59 223.3 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 220.8 Td (The Google account for info@beevif.org) Tj ET
+0.129 0.663 0.486 rg 59 205.1 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 202.6 Td (A free Cloudflare account \(cloudflare.com\)) Tj ET
+0.129 0.663 0.486 rg 59 186.9 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 184.4 Td (Access to wherever the nestling2innovate.org domain is registered) Tj ET
+0.129 0.663 0.486 rg 59 168.7 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 166.2 Td (A computer with the package unzipped) Tj ET
+BT /F1 9 Tf 0.29 0.35 0.40 rg 56.0 66.0 Td (A programme of BEEVIF. Guide version: November 2026. Questions: info@beevif.org) Tj ET
+
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3516 >>
+stream
+0.957 0.651 0.149 rg 0 834 198.3 8 re f
+0.129 0.663 0.486 rg 198.3 834 198.3 8 re f
+0.18 0.608 0.776 rg 396.6 834 198.4 8 re f
+BT /F2 22 Tf 0.071 0.125 0.169 rg 56.0 756.0 Td (1. What is in the package) Tj ET
+0.071 0.125 0.169 RG 1.2 w 56 746.0 m 539 746.0 l S
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 722.8 Td (Unzip the download. You will see two folders and this guide.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 695.8 Td (site folder: the website) Tj ET
+0.93 0.92 0.89 rg 56 545.8 483 142 re f
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 668.8 Td (site/) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 655.8 Td (  index.html            Home page) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 642.8 Td (  get-involved.html     Apply, volunteer, partner, donate, contact forms) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 629.8 Td (  policies.html         Privacy, safeguarding, accessibility, registration) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 616.8 Td (  n2i-backend.js        The one file you edit to switch on the forms) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 603.8 Td (  support.js            Runs the pages. Do not edit) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 590.8 Td (  assets/               Logos and photos) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 577.8 Td (  _headers              Security settings read by Cloudflare) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 564.8 Td (  robots.txt            Tells search engines they may index the site) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 551.8 Td (  sitemap.xml           Lists the three pages for search engines) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 515.8 Td (backend folder: where form answers go) Tj ET
+0.93 0.92 0.89 rg 56 456.8 483 51 re f
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 488.8 Td (backend/) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 475.8 Td (  google-apps-script.gs   The backend code. Paste into Google Apps Script) Tj ET
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 462.8 Td (  README.md               Short version of section 2 of this guide) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 426.8 Td (How the pieces fit together) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 407.5 Td (A visitor fills in a form or the newsletter box. The page hands the answers to n2i-backend.js, which) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 392.3 Td (sends them to your Google Apps Script. The script saves a row in your Google Sheet and emails) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 377.1 Td (info@beevif.org.) Tj ET
+1 0.953 0.851 rg 56 323.1 483 43 re f
+0.957 0.651 0.149 rg 56 323.1 4 43 re f
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 346.6 Td (Until the backend is switched on, the site still works. Forms open the visitor's own email app with their) Tj ET
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 332.1 Td (answers filled in, addressed to info@beevif.org.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 294.1 Td (Reading the code) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 274.9 Td (Every file has comments that say what each part does. In the HTML pages, comments look like <!-- this) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 259.6 Td (-->. In the script parts they start with two slashes. Lines marked CONTENT hold the words and lists) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 244.4 Td (shown on the page, such as team members, news cards and questions.) Tj ET
+BT /F1 8.5 Tf 0.29 0.35 0.40 rg 56 30 Td (N2I website setup and hosting guide) Tj ET BT /F1 8.5 Tf 0.29 0.35 0.40 rg 509 30 Td (Page 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4465 >>
+stream
+0.957 0.651 0.149 rg 0 834 198.3 8 re f
+0.129 0.663 0.486 rg 198.3 834 198.3 8 re f
+0.18 0.608 0.776 rg 396.6 834 198.4 8 re f
+BT /F2 22 Tf 0.071 0.125 0.169 rg 56.0 756.0 Td (2. Switch on the backend) Tj ET
+0.071 0.125 0.169 RG 1.2 w 56 746.0 m 539 746.0 l S
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 722.8 Td (The backend is free. It runs on a Google Sheet and Google Apps Script inside the info@beevif.org) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 707.5 Td (account.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 680.5 Td (Create the sheet) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 661.3 Td (1.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 661.3 Td (Sign in to Google as info@beevif.org and go to sheets.google.com.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 642.1 Td (2.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 642.1 Td (Create a blank spreadsheet and name it "N2I website submissions".) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 622.9 Td (3.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 622.9 Td (Look at the address bar. Copy the long code between /d/ and /edit. This is the Sheet ID.) Tj ET
+0.93 0.92 0.89 rg 56 589.9 483 25 re f
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 595.9 Td (https://docs.google.com/spreadsheets/d/  THIS-LONG-CODE  /edit) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 559.9 Td (Add the script) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 540.7 Td (4.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 540.7 Td (In the sheet, open the Extensions menu and choose Apps Script.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 521.5 Td (5.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 521.5 Td (Delete the sample code. Open backend/google-apps-script.gs from the package in a text editor,) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 506.3 Td (copy all of it and paste it in.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 487.1 Td (6.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 487.1 Td (Near the top, replace PASTE_YOUR_GOOGLE_SHEET_ID_HERE with your Sheet ID. Keep the) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 471.9 Td (quote marks.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 452.7 Td (7.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 452.7 Td (Click the save icon.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 426.7 Td (Publish it) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 407.5 Td (8.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 407.5 Td (Click Deploy, then New deployment. Click the gear icon and choose Web app.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 388.3 Td (9.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 388.3 Td (Set "Execute as" to Me. Set "Who has access" to Anyone.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 369.1 Td (10.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 369.1 Td (Click Deploy. Google asks for permission to edit the sheet and send email as you. Approve it.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 349.9 Td (11.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 349.9 Td (Copy the Web app URL. It ends in /exec. Keep it for section 3.) Tj ET
+1 0.953 0.851 rg 56 296.9 483 43 re f
+0.957 0.651 0.149 rg 56 296.9 4 43 re f
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 320.4 Td ("Anyone" means anyone can send a form to the script. It does not let anyone read your sheet. Only) Tj ET
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 305.9 Td (people you share the sheet with can see the answers.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 267.9 Td (What you get) Tj ET
+0.129 0.663 0.486 rg 59 251.2 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 248.7 Td (One tab per form: Applications, Volunteers, Partners, Donation pledges, Messages, Newsletter.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 233.5 Td (Tabs are created the first time each form is used.) Tj ET
+0.129 0.663 0.486 rg 59 217.8 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 215.3 Td (An email to info@beevif.org for every form. Press reply to answer the person directly.) Tj ET
+0.129 0.663 0.486 rg 59 199.6 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 197.1 Td (Newsletter addresses saved once each, with no email notification.) Tj ET
+0.129 0.663 0.486 rg 59 181.4 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 178.9 Td (Protection against spam bots, repeat sending and harmful spreadsheet entries.) Tj ET
+BT /F1 8.5 Tf 0.29 0.35 0.40 rg 56 30 Td (N2I website setup and hosting guide) Tj ET BT /F1 8.5 Tf 0.29 0.35 0.40 rg 509 30 Td (Page 3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2218 >>
+stream
+0.957 0.651 0.149 rg 0 834 198.3 8 re f
+0.129 0.663 0.486 rg 198.3 834 198.3 8 re f
+0.18 0.608 0.776 rg 396.6 834 198.4 8 re f
+BT /F2 22 Tf 0.071 0.125 0.169 rg 56.0 756.0 Td (3. Connect the website to the backend) Tj ET
+0.071 0.125 0.169 RG 1.2 w 56 746.0 m 539 746.0 l S
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 722.8 Td (1.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 722.8 Td (Open site/n2i-backend.js in a text editor such as Notepad or TextEdit.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 703.6 Td (2.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 703.6 Td (Find the line that says endpoint and paste your Web app URL between the quote marks.) Tj ET
+0.93 0.92 0.89 rg 56 670.6 483 25 re f
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 676.6 Td (endpoint: 'https://script.google.com/macros/s/AKfy...your-code.../exec',) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 647.4 Td (3.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 647.4 Td (Save the file. That is the only change needed.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 628.2 Td (To send form notifications to a different inbox, change NOTIFY at the top of the Apps Script, then) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 612.9 Td (publish a new version \(section 6\).) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 585.9 Td (Try it on your computer first \(optional\)) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 566.7 Td (The pages need to be served by a small local web server and need an internet connection for fonts and) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 551.5 Td (the map. If you have Python installed, open a terminal in the site folder and run:) Tj ET
+0.93 0.92 0.89 rg 56 517.5 483 25 re f
+BT /F3 9 Tf 0.071 0.125 0.169 rg 66.0 523.5 Td (python3 -m http.server 8000) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 494.3 Td (Then open http://localhost:8000 in your browser. If you would rather skip this, go to section 4. Cloudflare) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 479.0 Td (gives you a private preview address to test on before the domain is connected.) Tj ET
+BT /F1 8.5 Tf 0.29 0.35 0.40 rg 56 30 Td (N2I website setup and hosting guide) Tj ET BT /F1 8.5 Tf 0.29 0.35 0.40 rg 509 30 Td (Page 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4635 >>
+stream
+0.957 0.651 0.149 rg 0 834 198.3 8 re f
+0.129 0.663 0.486 rg 198.3 834 198.3 8 re f
+0.18 0.608 0.776 rg 396.6 834 198.4 8 re f
+BT /F2 22 Tf 0.071 0.125 0.169 rg 56.0 756.0 Td (4. Put the site live on Cloudflare Pages) Tj ET
+0.071 0.125 0.169 RG 1.2 w 56 746.0 m 539 746.0 l S
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 722.8 Td (Cloudflare Pages hosts the site free of charge, with HTTPS included.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 695.8 Td (Upload the site) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 676.6 Td (1.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 676.6 Td (Sign in at dash.cloudflare.com. Create a free account first if you need one.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 657.4 Td (2.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 657.4 Td (In the left menu choose Workers & Pages, then Create. Choose Pages and the option to upload) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 642.2 Td (your assets \(direct upload\).) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 623.0 Td (3.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 623.0 Td (Give the project a name, for example n2i-website.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 603.8 Td (4.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 603.8 Td (Drag the whole site folder into the upload box. Upload the folder itself, not the zip and not the) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 588.6 Td (package folder.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 569.4 Td (5.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 569.4 Td (Click Deploy site. After a minute Cloudflare shows an address like n2i-website.pages.dev.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 550.2 Td (6.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 550.2 Td (Open that address and run the checks in section 5 before connecting the domain.) Tj ET
+1 0.953 0.851 rg 56 497.2 483 43 re f
+0.957 0.651 0.149 rg 56 497.2 4 43 re f
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 520.7 Td (Cloudflare changes its menus from time to time. If the labels differ, look for Pages, then a choice) Tj ET
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 506.2 Td (between connecting Git and uploading files. Choose uploading files.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 468.2 Td (Connect nestling2innovate.org) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 449.0 Td (7.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 449.0 Td (Open your Pages project and choose the Custom domains tab. Click Set up a custom domain.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 429.8 Td (8.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 429.8 Td (Type nestling2innovate.org and continue.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 410.6 Td (9.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 410.6 Td (If the domain already uses Cloudflare for DNS, Cloudflare adds the record for you. Confirm.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 391.4 Td (10.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 391.4 Td (If the domain is managed elsewhere, Cloudflare shows a CNAME record pointing to your) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 376.2 Td (pages.dev address. Add it at your domain registrar, or move the domain's nameservers to) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 361.0 Td (Cloudflare as the screen describes.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 341.8 Td (11.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 341.8 Td (Repeat for www.nestling2innovate.org so both addresses work.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 322.6 Td (12.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 322.6 Td (Wait for the status to show Active. This can take from a few minutes to a day.) Tj ET
+1 0.953 0.851 rg 56 269.6 483 43 re f
+0.957 0.651 0.149 rg 56 269.6 4 43 re f
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 293.1 Td (If the current website is still live on this domain, connecting it here replaces that site. Choose a quiet) Tj ET
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 278.6 Td (time and tell the team first.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 240.6 Td (Other hosts) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 221.3 Td (The site folder is plain files, so it also works on Netlify, GitHub Pages, Vercel or ordinary web hosting.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 206.1 Td (Upload the contents of the site folder to the web root. The _headers file is read by Cloudflare and Netlify) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 190.9 Td (and ignored elsewhere.) Tj ET
+BT /F1 8.5 Tf 0.29 0.35 0.40 rg 56 30 Td (N2I website setup and hosting guide) Tj ET BT /F1 8.5 Tf 0.29 0.35 0.40 rg 509 30 Td (Page 5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3566 >>
+stream
+0.957 0.651 0.149 rg 0 834 198.3 8 re f
+0.129 0.663 0.486 rg 198.3 834 198.3 8 re f
+0.18 0.608 0.776 rg 396.6 834 198.4 8 re f
+BT /F2 22 Tf 0.071 0.125 0.169 rg 56.0 756.0 Td (5. Test before you announce it) Tj ET
+0.071 0.125 0.169 RG 1.2 w 56 746.0 m 539 746.0 l S
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 722.8 Td (Run these checks on the pages.dev address first, then again on the real domain.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 695.8 Td (Forms and newsletter) Tj ET
+0.129 0.663 0.486 rg 59 679.1 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 676.6 Td (Send one test for each form on the Get involved page: apply, volunteer, partner, donate, contact.) Tj ET
+0.129 0.663 0.486 rg 59 660.9 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 658.4 Td (Each should show "We have received your form", add a row to the right tab and send an email to) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 643.2 Td (info@beevif.org.) Tj ET
+0.129 0.663 0.486 rg 59 627.5 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 625.0 Td (Subscribe to the newsletter with a test address. It should appear once in the Newsletter tab, even if) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 609.8 Td (you subscribe twice.) Tj ET
+0.129 0.663 0.486 rg 59 594.1 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 591.6 Td (Delete your test rows afterwards.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 566.6 Td (Pages and links) Tj ET
+0.129 0.663 0.486 rg 59 549.9 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 547.4 Td (Every menu item scrolls to its section. Footer links open the right page.) Tj ET
+0.129 0.663 0.486 rg 59 531.7 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 529.2 Td (Privacy, Safeguarding, Accessibility and Security open the Policies page at the right place.) Tj ET
+0.129 0.663 0.486 rg 59 513.5 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 511.0 Td (The five social links and Get directions open in a new tab.) Tj ET
+0.129 0.663 0.486 rg 59 495.3 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 492.8 Td (The map shows Special Grace Academy. If the pin is wrong, see section 7.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 467.8 Td (Phones and accessibility) Tj ET
+0.129 0.663 0.486 rg 59 451.1 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 448.6 Td (Open the site on a phone. Nothing should be cut off at the sides.) Tj ET
+0.129 0.663 0.486 rg 59 432.9 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 430.4 Td (Try the three text sizes, high contrast and animations off. The choice should stay when you move to) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 415.2 Td (another page.) Tj ET
+0.129 0.663 0.486 rg 59 399.5 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 397.0 Td (Press the Tab key from the top of the page. A gold outline should show where you are, starting with) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 381.8 Td ("Skip to main content".) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 356.8 Td (Security) Tj ET
+0.129 0.663 0.486 rg 59 340.1 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 337.6 Td (The address bar shows a padlock and starts with https.) Tj ET
+0.129 0.663 0.486 rg 59 321.9 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 319.4 Td (Typing http://nestling2innovate.org sends you to the https version. If not, turn on Always Use HTTPS) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 304.2 Td (under SSL/TLS, Edge Certificates in Cloudflare.) Tj ET
+BT /F1 8.5 Tf 0.29 0.35 0.40 rg 56 30 Td (N2I website setup and hosting guide) Tj ET BT /F1 8.5 Tf 0.29 0.35 0.40 rg 509 30 Td (Page 6) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 3858 >>
+stream
+0.957 0.651 0.149 rg 0 834 198.3 8 re f
+0.129 0.663 0.486 rg 198.3 834 198.3 8 re f
+0.18 0.608 0.776 rg 396.6 834 198.4 8 re f
+BT /F2 22 Tf 0.071 0.125 0.169 rg 56.0 756.0 Td (6. Keeping the site up to date) Tj ET
+0.071 0.125 0.169 RG 1.2 w 56 746.0 m 539 746.0 l S
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 716.0 Td (Change words, photos or team members) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 696.8 Td (1.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 696.8 Td (Edit the file in the site folder. Team, news, courses and questions are in index.html on the lines) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 681.6 Td (marked CONTENT.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 662.4 Td (2.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 662.4 Td (To add a photo, put it in site/assets and use the same file name in the code. Keep photos under) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 647.2 Td (about 400 KB so pages load quickly.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 628.0 Td (3.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 628.0 Td (In Cloudflare, open your Pages project, choose Create new deployment and upload the site folder) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 612.8 Td (again.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 593.6 Td (Each upload is kept. If something goes wrong, open Deployments, find the last good one and choose) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 578.3 Td (Rollback.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 551.3 Td (Change the backend) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 532.1 Td (1.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 532.1 Td (Edit the code in Apps Script and save.) Tj ET
+BT /F2 10.5 Tf 0.071 0.125 0.169 rg 56.0 512.9 Td (2.) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 80.0 512.9 Td (Click Deploy, Manage deployments, the pencil icon, then choose New version and Deploy.) Tj ET
+1 0.953 0.851 rg 56 459.9 483 43 re f
+0.957 0.651 0.149 rg 56 459.9 4 43 re f
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 483.4 Td (If you skip "New version", your change will not go live. The web app URL stays the same, so the) Tj ET
+BT /F1 10 Tf 0.071 0.125 0.169 rg 72.0 468.9 Td (website needs no change.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 430.9 Td (Newsletter) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 411.7 Td (The Newsletter tab is your list. To send an update, copy the addresses into the BCC line of an email, or) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 396.5 Td (import the tab into a mailing service such as Mailchimp or Brevo. To unsubscribe someone, delete their) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 381.3 Td (row.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 354.3 Td (Looking after people's information) Tj ET
+0.129 0.663 0.486 rg 59 337.6 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 335.1 Td (The sheet holds children's and guardians' details. Share it only with staff who need it, and never by) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 319.9 Td (public link.) Tj ET
+0.129 0.663 0.486 rg 59 304.2 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 301.7 Td (Turn on 2-Step Verification for the info@beevif.org Google account and for Cloudflare.) Tj ET
+0.129 0.663 0.486 rg 59 286.0 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 283.5 Td (Ghana's Data Protection Act, 2012 \(Act 843\) expects organisations that hold personal data to) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 268.3 Td (register with the Data Protection Commission. Check that BEEVIF's registration is current.) Tj ET
+0.129 0.663 0.486 rg 59 252.6 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 250.1 Td (Delete applications you no longer need at the end of each cohort.) Tj ET
+BT /F1 8.5 Tf 0.29 0.35 0.40 rg 56 30 Td (N2I website setup and hosting guide) Tj ET BT /F1 8.5 Tf 0.29 0.35 0.40 rg 509 30 Td (Page 7) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 3918 >>
+stream
+0.957 0.651 0.149 rg 0 834 198.3 8 re f
+0.129 0.663 0.486 rg 198.3 834 198.3 8 re f
+0.18 0.608 0.776 rg 396.6 834 198.4 8 re f
+BT /F2 22 Tf 0.071 0.125 0.169 rg 56.0 756.0 Td (7. Fixing common problems) Tj ET
+0.071 0.125 0.169 RG 1.2 w 56 746.0 m 539 746.0 l S
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 716.0 Td (A form says "We could not send your form") Tj ET
+0.129 0.663 0.486 rg 59 699.3 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 696.8 Td (Check the endpoint in n2i-backend.js. It must start with https and end with /exec.) Tj ET
+0.129 0.663 0.486 rg 59 681.1 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 678.6 Td (In Apps Script, Manage deployments: "Who has access" must be Anyone.) Tj ET
+0.129 0.663 0.486 rg 59 662.9 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 660.4 Td (If you edited the script, publish a New version.) Tj ET
+0.129 0.663 0.486 rg 59 644.7 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 642.2 Td (The same email address can send each form once a minute. Wait and try again.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 617.2 Td (Forms open an email app instead of sending) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 598.0 Td (The endpoint is still empty, or the edited n2i-backend.js was not uploaded. Fix the file and upload the) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 582.7 Td (site folder again.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 555.7 Td (No notification email arrives) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 536.5 Td (Check the spam folder of info@beevif.org. Free Google accounts can send about 100 script emails a) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 521.3 Td (day. Rows are still saved to the sheet when that limit is reached.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 494.3 Td (The map is blank or shows the wrong place) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 475.1 Td (Open index.html and search for "Map showing". In the line below, the place is the text after q= with plus) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 459.8 Td (signs for spaces. Replace it with the school's exact name and area, or with its coordinates, for example) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 444.6 Td (q=5.6037,-0.1870. Change the Get directions link just below in the same way.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 417.6 Td (The site still shows the old version) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 398.4 Td (Hold Shift and press refresh. If it persists, in Cloudflare open Caching, Configuration and choose Purge) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 383.2 Td (Everything.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 356.2 Td (The domain shows an error after connecting) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 336.9 Td (DNS changes can take up to a day. Check the Custom domains tab shows Active, and that no old A or) Tj ET
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 56.0 321.7 Td (CNAME record for the same name is left at your registrar.) Tj ET
+BT /F2 13 Tf 0.055 0.435 0.604 rg 56.0 294.7 Td (Before launch: still to confirm) Tj ET
+0.129 0.663 0.486 rg 59 278.0 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 275.5 Td (Check the map pin and the wording of the One of 100 Million event.) Tj ET
+0.129 0.663 0.486 rg 59 259.8 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 257.3 Td (Have the privacy, safeguarding and photo consent text checked against your real policies.) Tj ET
+0.129 0.663 0.486 rg 59 241.6 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 239.1 Td (Add payment details. The donate form records a pledge and does not take money.) Tj ET
+0.129 0.663 0.486 rg 59 223.4 4 4 re f
+BT /F1 10.5 Tf 0.071 0.125 0.169 rg 72.0 220.9 Td (Confirm that the photos used have the consent described on the Policies page.) Tj ET
+BT /F1 8.5 Tf 0.29 0.35 0.40 rg 56 30 Td (N2I website setup and hosting guide) Tj ET BT /F1 8.5 Tf 0.29 0.35 0.40 rg 509 30 Td (Page 8) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+22 0 obj
+<< /Title (N2I website setup and hosting guide) /Author (Nestling 2Innovate Initiative) >>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000000009 00000 n 
+0000000106 00000 n 
+0000000208 00000 n 
+0000000303 00000 n 
+0000000408 00000 n 
+0000003038 00000 n 
+0000003184 00000 n 
+0000006752 00000 n 
+0000006898 00000 n 
+0000011415 00000 n 
+0000011562 00000 n 
+0000013833 00000 n 
+0000013981 00000 n 
+0000018669 00000 n 
+0000018817 00000 n 
+0000022436 00000 n 
+0000022584 00000 n 
+0000026495 00000 n 
+0000026643 00000 n 
+0000030614 00000 n 
+0000030762 00000 n 
+0000030812 00000 n 
+trailer
+<< /Size 23 /Root 21 0 R /Info 22 0 R >>
+startxref
+30919
+%%EOF
