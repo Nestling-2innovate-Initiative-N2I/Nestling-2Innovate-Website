@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Get involved | Nestling 2Innovate Initiative</title>
+<meta name="description" content="Apply to learn free, volunteer, partner, donate or contact Nestling 2Innovate Initiative, a programme of BEEVIF in Accra, Ghana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#F6F4EF;color:#12202B;font-family:'IBM Plex Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0E6F9A;text-decoration:underline}
+a:hover{color:#0A506F}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid #F4A626!important;outline-offset:3px!important;box-shadow:0 0 0 7px #12202B!important;border-radius:6px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script src="n2i-backend.js"></script>
+</helmet>
+
+<div style="min-height:100vh;overflow-x:clip;zoom:{{ zoom }};filter:{{ contrastFilter }};display:flex;flex-direction:column">
+<a href="#form" style="position:absolute;left:12px;top:-120px;z-index:100;padding:16px 22px;border-radius:999px;background:#12202B;color:#fff;font:600 17px/1 Outfit,sans-serif" style-focus="top:12px;color:#fff">Skip to the form</a>
+
+<!-- Sticky header with links back to the home page -->
+<header style="position:sticky;top:0;z-index:50;background:rgba(246,244,239,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(18,32,43,.1)">
+<div style="max-width:1180px;margin:0 auto;padding:12px clamp(16px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap">
+<a href="index.html" style="display:flex;align-items:center"><img src="assets/n2i-lockup-h-crop.png" alt="Nestling 2Innovate Initiative, home" style="height:clamp(44px,6vw,58px);width:auto;display:block"></a>
+<nav aria-label="Main" style="display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;font:600 16px/1 Outfit,sans-serif">
+<a href="index.html" style="color:#12202B;text-decoration:none;padding:14px 4px" style-hover="color:#0E6F9A">← Home</a>
+<a href="index.html#pathway" style="color:#12202B;text-decoration:none;padding:14px 4px" style-hover="color:#0E6F9A">Courses</a>
+<a href="policies.html" style="color:#12202B;text-decoration:none;padding:14px 4px" style-hover="color:#0E6F9A">Policies</a>
+</nav>
+</div>
+</header>
+
+<main style="flex:1;max-width:1180px;width:100%;margin:0 auto;padding:clamp(36px,6vw,80px) clamp(16px,4vw,48px) clamp(56px,8vw,112px)">
+<div style="display:flex;flex-direction:column;gap:18px;max-width:780px">
+<div style="font:600 14px/1 Outfit,sans-serif;letter-spacing:.28em;color:#4A5A66">GET INVOLVED</div>
+<h1 style="font:700 clamp(40px,6vw,76px)/1 Outfit,sans-serif;letter-spacing:-.035em;text-wrap:balance">There's a place for you in the nest.</h1>
+<p style="font-size:19px;line-height:1.6;color:#3C4B57;text-wrap:pretty">Choose what you would like to do. Each form takes about two minutes. If you would rather talk, call <a href="tel:+233543687558">+233 54 368 7558</a>.</p>
+</div>
+
+<!-- Form picker: apply, volunteer, partner, donate, contact -->
+<div role="group" aria-label="What would you like to do?" style="margin-top:clamp(28px,4vw,44px);display:flex;gap:10px;flex-wrap:wrap">
+<sc-for list="{{ tabs }}" as="tb" hint-placeholder-count="5">
+<button onClick="{{ tb.select }}" aria-pressed="{{ tb.on }}" style="min-height:52px;padding:0 22px;border-radius:999px;border:1.5px solid #12202B;background:{{ tb.bg }};color:{{ tb.fg }};font:600 17px/1 Outfit,sans-serif;cursor:pointer">{{ tb.label }}</button>
+</sc-for>
+</div>
+
+<div id="form" style="margin-top:clamp(24px,3vw,36px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px);align-items:start;scroll-margin-top:110px">
+
+<div style="grid-column:span 1;background:#fff;border-radius:28px;padding:clamp(22px,4vw,44px);border:1.5px solid rgba(18,32,43,.1);min-width:0">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<!-- The form. Its fields come from defs() in the script below -->
+<form onSubmit="{{ submit }}" style="display:flex;flex-direction:column;gap:22px">
+<!-- Honeypot: hidden from people, filled in by spam bots, rejected by the backend -->
+<div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this field empty<input type="text" tabIndex="-1" autoComplete="off" value="{{ hp }}" onChange="{{ setHp }}"></label></div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<span style="width:56px;height:18px;background:{{ accent }};clip-path:polygon(0 60%,50% 0,100% 60%,100% 100%,50% 45%,0 100%)"></span>
+<h2 style="font:700 clamp(30px,3.4vw,42px)/1.05 Outfit,sans-serif;letter-spacing:-.03em">{{ title }}</h2>
+<p style="font-size:17px;line-height:1.6;color:#3C4B57;text-wrap:pretty">{{ intro }}</p>
+</div>
+<sc-for list="{{ fields }}" as="fd" hint-placeholder-count="6">
+<div style="display:flex;flex-direction:column;gap:8px">
+<label for="{{ fd.id }}" style="font:600 17px/1.3 Outfit,sans-serif">{{ fd.label }} <span style="font-weight:400;color:#4A5A66">{{ fd.opt }}</span></label>
+<sc-if value="{{ fd.hasHint }}" hint-placeholder-val="{{ false }}"><span style="font-size:15px;line-height:1.45;color:#4A5A66">{{ fd.hint }}</span></sc-if>
+<sc-if value="{{ fd.isInput }}" hint-placeholder-val="{{ true }}">
+<input id="{{ fd.id }}" type="{{ fd.type }}" value="{{ fd.value }}" onChange="{{ fd.onChange }}" required="{{ fd.required }}" autoComplete="{{ fd.ac }}" style="width:100%;min-height:56px;padding:14px 16px;border-radius:14px;border:1.5px solid #4A5A66;background:#fff;color:#12202B;font:400 18px 'IBM Plex Sans',sans-serif">
+</sc-if>
+<sc-if value="{{ fd.isSelect }}" hint-placeholder-val="{{ false }}">
+<select id="{{ fd.id }}" value="{{ fd.value }}" onChange="{{ fd.onChange }}" required="{{ fd.required }}" style="width:100%;min-height:56px;padding:14px 16px;border-radius:14px;border:1.5px solid #4A5A66;background:#fff;color:#12202B;font:400 18px 'IBM Plex Sans',sans-serif">
+<option value="">Please choose</option>
+<sc-for list="{{ fd.options }}" as="o" hint-placeholder-count="3"><option value="{{ o }}">{{ o }}</option></sc-for>
+</select>
+</sc-if>
+<sc-if value="{{ fd.isTextarea }}" hint-placeholder-val="{{ false }}">
+<textarea id="{{ fd.id }}" value="{{ fd.value }}" onChange="{{ fd.onChange }}" required="{{ fd.required }}" rows="4" style="width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid #4A5A66;background:#fff;color:#12202B;font:400 18px/1.5 'IBM Plex Sans',sans-serif;resize:vertical"></textarea>
+</sc-if>
+</div>
+</sc-for>
+<label style="display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.5;color:#3C4B57;cursor:pointer">
+<input type="checkbox" required="required" style="flex:none;width:26px;height:26px;margin:0;accent-color:#0E6F9A">
+<span>I agree to N2I using these details to reply to me, as set out in the <a href="policies.html#privacy">privacy notice</a>.</span>
+</label>
+<div style="display:flex;flex-direction:column;gap:12px">
+<button type="submit" style="align-self:flex-start;min-height:58px;padding:0 30px;border-radius:999px;border:none;background:#12202B;color:#fff;font:600 18px/1 Outfit,sans-serif;cursor:pointer" style-hover="background:#0A506F">{{ ctaLabel }} <span style="color:#F4A626">→</span></button>
+<sc-if value="{{ mailMode }}" hint-placeholder-val="{{ true }}"><p style="font-size:15px;line-height:1.5;color:#4A5A66">Sending opens your email app with your answers filled in, addressed to {{ to }}. Nothing is sent until you press send there.</p></sc-if>
+<sc-if value="{{ apiMode }}" hint-placeholder-val="{{ false }}"><p style="font-size:15px;line-height:1.5;color:#4A5A66">Your answers go straight to the N2I team at {{ to }}.</p></sc-if>
+<sc-if value="{{ err }}" hint-placeholder-val="{{ false }}"><p role="alert" style="font-size:17px;line-height:1.5;color:#8F2413;font-weight:600">We could not send your form. Please try again, or <a href="{{ mailto }}">send it by email instead</a>.</p></sc-if>
+</div>
+</form>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<!-- Confirmation shown after a form is sent -->
+<div role="status" style="display:flex;flex-direction:column;gap:18px">
+<span style="width:64px;height:64px;border-radius:50%;background:#21A97C;color:#fff;display:flex;align-items:center;justify-content:center;font:700 32px/1 Outfit,sans-serif">✓</span>
+<h2 style="font:700 clamp(30px,3.4vw,42px)/1.05 Outfit,sans-serif;letter-spacing:-.03em">Thank you, {{ firstName }}.</h2>
+<sc-if value="{{ sentMail }}" hint-placeholder-val="{{ true }}">
+<p style="font-size:18px;line-height:1.6;color:#3C4B57;text-wrap:pretty">Your email app should have opened with your message ready to send to {{ to }}. Press send there to finish.</p>
+<p style="font-size:18px;line-height:1.6;color:#3C4B57;text-wrap:pretty">If nothing opened, <a href="{{ mailto }}">open the email again</a>, write to <a href="{{ toHref }}">{{ to }}</a>, or call <a href="tel:+233543687558">+233 54 368 7558</a>.</p>
+</sc-if>
+<sc-if value="{{ sentApi }}" hint-placeholder-val="{{ false }}">
+<p style="font-size:18px;line-height:1.6;color:#3C4B57;text-wrap:pretty">We have received your form and it has gone to the N2I team. We will reply to the email address you gave.</p>
+<p style="font-size:18px;line-height:1.6;color:#3C4B57;text-wrap:pretty">Need to reach us sooner? Call <a href="tel:+233543687558">+233 54 368 7558</a>.</p>
+</sc-if>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<button onClick="{{ reset }}" style="min-height:52px;padding:0 22px;border-radius:999px;border:1.5px solid #12202B;background:#fff;color:#12202B;font:600 17px/1 Outfit,sans-serif;cursor:pointer">Fill in another form</button>
+<a href="index.html" style="display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:999px;background:#12202B;color:#fff;font:600 17px/1 Outfit,sans-serif;text-decoration:none" style-hover="background:#0A506F;color:#fff">Back to home</a>
+</div>
+</div>
+</sc-if>
+</div>
+
+<!-- Side panel: key facts for the chosen form, and phone and email contacts -->
+<aside style="display:flex;flex-direction:column;gap:16px;min-width:0">
+<div style="background:#12202B;color:#fff;border-radius:24px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:14px">
+<div style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.24em;color:#F4A626">{{ sideKicker }}</div>
+<sc-for list="{{ sidePoints }}" as="pt" hint-placeholder-count="3">
+<p style="font-size:17px;line-height:1.55;color:#DCE6EC;display:flex;gap:12px;align-items:baseline"><span style="flex:none;width:10px;height:10px;border-radius:50%;background:{{ accent }}"></span><span>{{ pt }}</span></p>
+</sc-for>
+</div>
+<div style="background:#fff;border-radius:24px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:12px;border:1.5px solid rgba(18,32,43,.1);font-size:17px;line-height:1.5">
+<div style="font:600 13px/1 Outfit,sans-serif;letter-spacing:.24em;color:#4A5A66">PREFER TO TALK?</div>
+<a href="tel:+233543687558" style="font:600 22px/1.3 Outfit,sans-serif;color:#12202B">+233 54 368 7558</a>
+<a href="mailto:info@beevif.org" style="overflow-wrap:anywhere">info@beevif.org</a>
+<a href="mailto:partnerships@beevif.org" style="overflow-wrap:anywhere">partnerships@beevif.org</a>
+<span style="color:#4A5A66">Accra, Ghana</span>
+</div>
+</aside>
+</div>
+</main>
+
+<!-- Footer -->
+<footer style="background:#12202B;color:#B9C6CF">
+<div style="max-width:1180px;margin:0 auto;padding:36px clamp(16px,4vw,48px);display:flex;justify-content:space-between;align-items:center;gap:20px 32px;flex-wrap:wrap;font-size:16px">
+<div style="display:flex;align-items:center;gap:14px"><span style="background:#fff;border-radius:12px;padding:8px 12px;display:flex"><img src="assets/beevif-logo-crop.png" alt="BEEVIF International" style="height:38px;width:auto;display:block"></span><span style="font:600 12px/1.5 Outfit,sans-serif;letter-spacing:.2em;color:#fff">A PROGRAMME OF<br>BEEVIF INTERNATIONAL</span></div>
+<nav aria-label="Footer" style="display:flex;gap:8px 22px;flex-wrap:wrap">
+<a href="index.html" style="color:#fff">Home</a>
+<a href="policies.html#privacy" style="color:#fff">Privacy</a>
+<a href="policies.html#safeguarding" style="color:#fff">Safeguarding</a>
+<a href="policies.html#accessibility" style="color:#fff">Accessibility</a>
+<a href="policies.html#security" style="color:#fff">Security</a>
+</nav>
+<span>© 2026 BEEVIF · Nestling 2Innovate Initiative</span>
+</div>
+<div style="display:flex;height:6px"><div style="flex:1;background:#F4A626"></div><div style="flex:1;background:#21A97C"></div><div style="flex:1;background:#2E9BC6"></div></div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { form: 'apply', vals: {}, sent: false, mailto: '', zoom: 1, hc: false, busy: false, err: false, mode: 'mailto', hp: '' };
+  // The five forms, in tab order. The page address can end in #apply, #donate and so on
+  KEYS = ['apply', 'volunteer', 'partner', 'donate', 'contact'];
+  // On load: apply saved accessibility choices and open the form named in the address
+  componentDidMount() {
+    let a = {}; try { a = JSON.parse(localStorage.getItem('n2i-a11y') || '{}'); } catch (e) {}
+    this.setState({ zoom: a.z || 1, hc: !!a.c });
+    this.onHash = () => { const k = (location.hash || '').replace('#', ''); if (this.KEYS.includes(k)) this.setState({ form: k, sent: false }); };
+    window.addEventListener('hashchange', this.onHash); this.onHash();
+  }
+  componentWillUnmount() { window.removeEventListener('hashchange', this.onHash); }
+  // FORM DEFINITIONS: edit labels, options and help text here. "to" is the inbox used when no backend is connected
+  defs() {
+    const T = (id, label, o = {}) => ({ id, label, kind: 'input', type: 'text', required: true, ...o });
+    const S = (id, label, options, o = {}) => ({ id, label, kind: 'select', options, required: true, ...o });
+    const A = (id, label, o = {}) => ({ id, label, kind: 'textarea', required: false, ...o });
+    const name = T('name', 'Your full name', { ac: 'name' });
+    const email = T('email', 'Email address', { type: 'email', ac: 'email' });
+    const phone = T('phone', 'Phone or WhatsApp number', { type: 'tel', ac: 'tel', required: false });
+    return {
+      apply: { label: 'Apply to learn', accent: '#21A97C', to: 'info@beevif.org', subject: 'Learner application', title: 'Apply to learn free', cta: 'Send my application',
+        intro: 'For junior high and senior high students, senior high graduates and university students in Ghana. No fees and no experience needed.',
+        sideKicker: 'HOW COURSES RUN', side: ['Courses run mostly online, so you can join from home.', 'A limited number of learners can join in person on weekends at Special Grace Academy in Accra.', 'Every course is free to learners.', 'If you are under 18, we will contact your parent or guardian before you start.'],
+        fields: [name, T('age', 'Your age', { type: 'number' }), email, { ...phone, required: true },
+          T('guardian', 'Parent or guardian name and phone', { required: false, hint: 'Needed if you are under 18.' }),
+          S('level', 'Where are you in school?', ['Junior high school', 'Senior high school', 'Senior high graduate', 'University or college', 'Not in school at the moment']),
+          S('course', 'Which course would you like?', ['Web development', 'AI and machine learning', 'Entrepreneurship (100 Million Learners)', 'Not sure yet']),
+          S('mode', 'How would you like to attend?', ['Online', 'In person on weekends at Special Grace Academy (limited places)', 'Either']),
+          S('device', 'What can you use to learn?', ['A phone only', 'A laptop or desktop computer', 'I do not have a device yet']),
+          A('why', 'What would you like to build or learn?')] },
+      volunteer: { label: 'Volunteer', accent: '#F4A626', to: 'info@beevif.org', subject: 'Volunteer or mentor', title: 'Mentor or teach', cta: 'Send my details',
+        intro: 'Give an hour a month to review projects, run a session or advise a learner on a first venture. Most of it can be done online.',
+        sideKicker: 'WHAT TO EXPECT', side: ['Learners finish when someone is beside them. That is what our own results taught us.', 'Sessions are mostly online, so you can help from anywhere.', 'Everyone who works with learners follows our child safeguarding policy.'],
+        fields: [name, email, phone, S('role', 'How would you like to help?', ['Teach a session', 'Mentor a learner', 'Review learner projects', 'Advise on a first venture', 'Something else']),
+          T('skills', 'Your skills or field', { hint: 'For example web development, data, design, business.' }), T('time', 'Time you can give', { required: false, hint: 'For example one hour a month.' }), A('msg', 'Anything else we should know?')] },
+      partner: { label: 'Partner or sponsor', accent: '#2E9BC6', to: 'partnerships@beevif.org', subject: 'Partnership enquiry', title: 'Partner with N2I', cta: 'Start a conversation',
+        intro: 'For companies, foundations, schools and employers. Sponsor a cohort, fund the pathway, host interns or set a real project brief.',
+        sideKicker: 'WHAT YOU SHOULD KNOW', side: ['N2I has not yet received a grant, CSR contribution or any other external funding.', 'We publish the result of every programme, including the ones that went badly.', 'Ask for the funding brief and we will show what a cohort costs and what it produced.'],
+        fields: [name, T('org', 'Organisation', { ac: 'organization' }), email, phone, S('interest', 'What are you interested in?', ['Sponsor a cohort', 'Grant or multi-year funding', 'Host interns or set a project brief', 'Host a cohort at our school', 'Something else']), A('msg', 'Tell us a little more')] },
+      donate: { label: 'Donate', accent: '#E5593C', to: 'info@beevif.org', subject: 'Donation pledge', title: 'Back a learner', cta: 'Send my pledge',
+        intro: 'Tell us what you would like to give. We will reply with payment details and send you a receipt for every gift.',
+        sideKicker: 'WHERE IT GOES', side: ['Your gift goes to learners: devices, internet data, teaching time and learning space.', 'We report results for every programme so you can see what your support achieved.', 'N2I is a programme of BEEVIF, a registered Ghanaian non-profit.', 'We will never ask for your Mobile Money PIN, a password or a one-time code. Payment details only come from an @beevif.org address.'],
+        fields: [name, email, phone, T('amount', 'Amount you would like to give', { hint: 'Please include the currency, for example GHS 500.' }), S('freq', 'How often?', ['One time', 'Every month']), A('msg', 'Message')] },
+      contact: { label: 'Ask a question', accent: '#0E6F9A', to: 'info@beevif.org', subject: 'Website enquiry', title: 'Contact us', cta: 'Send my message',
+        intro: 'Ask a question, request a document or tell us about a problem with this website.',
+        sideKicker: 'DOCUMENTS YOU CAN REQUEST', side: ['The funding brief.', 'The full child safeguarding policy.', 'BEEVIF registration details.', 'The impact report for June 2025 to August 2026.'],
+        fields: [name, email, phone, S('topic', 'What is it about?', ['A general question', 'Request the funding brief', 'Request the safeguarding policy', 'Request registration details', 'A problem using this website', 'Press or media']), A('msg', 'Your message', { required: true })] },
+    };
+  }
+  // Builds the values the template reads for the form that is currently open
+  renderVals() {
+    const defs = this.defs(), key = this.state.form, d = defs[key];
+    const vals = this.state.vals[key] || {};
+    const setVal = (id, v) => this.setState(s => ({ vals: { ...s.vals, [key]: { ...(s.vals[key] || {}), [id]: v } } }));
+    const fields = d.fields.map(fd => ({ id: key + '-' + fd.id, label: fd.label, opt: fd.required ? '' : '(optional)', hint: fd.hint || '', hasHint: !!fd.hint,
+      isInput: fd.kind === 'input', isSelect: fd.kind === 'select', isTextarea: fd.kind === 'textarea', type: fd.type || 'text', ac: fd.ac || 'off',
+      options: fd.options || [], required: !!fd.required, value: vals[fd.id] || '', onChange: (e) => setVal(fd.id, e.target.value) }));
+    // True once an endpoint has been pasted into n2i-backend.js
+    const apiMode = !!(window.N2I && window.N2I.hasEndpoint());
+    // Send the form: straight to the backend if connected, otherwise by opening the visitor's email app
+    const submit = (e) => {
+      e.preventDefault();
+      if (this.state.busy) return;
+      const body = d.fields.map(fd => fd.label + ': ' + (vals[fd.id] || '-')).join('\n');
+      const mailto = 'mailto:' + d.to + '?subject=' + encodeURIComponent(d.subject + (vals.name ? ' · ' + vals.name : '')) + '&body=' + encodeURIComponent(body + '\n\nSent from the N2I website');
+      if (!apiMode) { this.setState({ sent: true, mode: 'mailto', mailto }); try { window.location.href = mailto; } catch (err) {} window.scrollTo({ top: 0 }); return; }
+      const fieldsOut = {}; d.fields.forEach(fd => { fieldsOut[fd.label] = vals[fd.id] || ''; });
+      this.setState({ busy: true, err: false, mailto });
+      window.N2I.submit(key, { name: vals.name || '', email: vals.email || '', fields: fieldsOut, website: this.state.hp })
+        .then(() => { this.setState({ busy: false, sent: true, mode: 'api' }); window.scrollTo({ top: 0 }); })
+        .catch(() => this.setState({ busy: false, err: true }));
+    };
+    const hc = this.state.hc;
+    return {
+      zoom: this.state.zoom || 1, contrastFilter: hc ? 'contrast(1.3) saturate(1.05)' : 'none',
+      tabs: this.KEYS.map(k => ({ label: defs[k].label, on: k === key, bg: k === key ? '#12202B' : '#fff', fg: k === key ? '#fff' : '#12202B', select: () => { this.setState({ form: k, sent: false }); try { history.replaceState(null, '', '#' + k); } catch (e) {} } })),
+      title: d.title, intro: d.intro, cta: d.cta, to: d.to, toHref: 'mailto:' + d.to, accent: d.accent, sideKicker: d.sideKicker, sidePoints: d.side,
+      apiMode, mailMode: !apiMode, err: this.state.err, busy: this.state.busy, ctaLabel: this.state.busy ? 'Sending' : d.cta, hp: this.state.hp, setHp: (e) => this.setState({ hp: e.target.value }), sentApi: this.state.mode === 'api', sentMail: this.state.mode !== 'api',
+      fields, submit, sent: this.state.sent, notSent: !this.state.sent, mailto: this.state.mailto,
+      firstName: (vals.name || 'and well done').split(' ')[0] === 'and' ? 'and well done' : (vals.name || '').split(' ')[0],
+      reset: () => this.setState(s => ({ sent: false, vals: { ...s.vals, [key]: {} } })),
+    };
+  }
+}
+</script>
+</body>
+</html>
